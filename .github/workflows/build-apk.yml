@@ -39,6 +39,12 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install buildozer "cython==0.29.36" virtualenv "setuptools<75"
 
+      - name: Patch Buildozer (ignore pre-release SDK build-tools such as 38.0.0rc1)
+        run: |
+          BZ=$(python -c "import buildozer.targets.android as a; print(a.__file__)")
+          sed -i 's/^            build_tools_versions.append(parse(version))$/            if not parse(version).is_prerelease:\n                build_tools_versions.append(parse(version))/' "$BZ"
+          grep -n -B1 -A1 "is_prerelease" "$BZ"
+
       - name: Cache Buildozer data
         uses: actions/cache@v4
         with:
