@@ -9,8 +9,8 @@ source.exclude_patterns = *.bat,README.md,.gitignore
 version = 1.0.0
 
 # Версии как в рабочей сборке NEXUS: закреплённый p4a + NDK 25b.
-# В этом p4a: Python 3.11.5, рецепт pygame 2.1.0, Cython 0.29.36.
-requirements = python3,pygame,sdl2,sdl2_image,sdl2_mixer,sdl2_ttf,setuptools
+# Python 3.10: старый pygame 2.1.0 не собирается на 3.11 (longintrepr.h). Cython 0.29.36.
+requirements = python3==3.10.12,hostpython3==3.10.12,pygame,sdl2,sdl2_image,sdl2_mixer,sdl2_ttf,setuptools
 
 orientation = portrait
 fullscreen = 1
