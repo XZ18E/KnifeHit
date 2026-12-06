@@ -1,0 +1,749 @@
+{
+ "version": 1,
+ "price_note": "apples-cost берётся из unlock.cost",
+ "knives": [
+  {
+   "id": "classic",
+   "name": "Classic Steel",
+   "rarity": "common",
+   "shape": "classic",
+   "blade": [
+    "#e8edf2",
+    "#9aa6b5"
+   ],
+   "handle": [
+    "#6b3f26",
+    "#40240f"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#c9a24a"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#c9a24a"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "default"
+   }
+  },
+  {
+   "id": "paring",
+   "name": "Paring Knife",
+   "rarity": "common",
+   "shape": "paring",
+   "blade": [
+    "#f4f6f8",
+    "#aeb8c4"
+   ],
+   "handle": [
+    "#e0554a",
+    "#a0302b"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#777"
+   },
+   "pommel": {
+    "type": "none",
+    "color": "#000"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 20
+   }
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter's Edge",
+   "rarity": "common",
+   "shape": "clip",
+   "blade": [
+    "#d9dee3",
+    "#8b97a6"
+   ],
+   "handle": [
+    "#7a5a3a",
+    "#4d3520"
+   ],
+   "wrap": "#2f2f2f",
+   "guard": {
+    "type": "bar",
+    "color": "#8a5a2b"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#8a5a2b"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 30
+   }
+  },
+  {
+   "id": "bread",
+   "name": "Bread Knife",
+   "rarity": "common",
+   "shape": "serrated",
+   "blade": [
+    "#f2f4f6",
+    "#b5bfca"
+   ],
+   "handle": [
+    "#f0d9a0",
+    "#c9a95f"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#bbbbbb"
+   },
+   "pommel": {
+    "type": "none",
+    "color": "#000"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "stage",
+    "level": 6
+   }
+  },
+  {
+   "id": "utility",
+   "name": "Utility Blade",
+   "rarity": "common",
+   "shape": "utility",
+   "blade": [
+    "#cfe3f5",
+    "#7ea3c8"
+   ],
+   "handle": [
+    "#2f6fb5",
+    "#1c4577"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#9fb8d6"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#9fb8d6"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 40
+   }
+  },
+  {
+   "id": "dagger",
+   "name": "Iron Dagger",
+   "rarity": "uncommon",
+   "shape": "dagger",
+   "blade": [
+    "#b9c2cc",
+    "#6c7785"
+   ],
+   "handle": [
+    "#303642",
+    "#161a22"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "wings",
+    "color": "#7b8696"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#7b8696"
+   },
+   "gem": "#4cd964",
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 60
+   }
+  },
+  {
+   "id": "cleaver",
+   "name": "Butcher's Cleaver",
+   "rarity": "uncommon",
+   "shape": "cleaver",
+   "blade": [
+    "#d7dce0",
+    "#8f98a3"
+   ],
+   "handle": [
+    "#8b2e22",
+    "#561b14"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#aab0b8"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#aab0b8"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 70
+   }
+  },
+  {
+   "id": "kunai",
+   "name": "Shadow Kunai",
+   "rarity": "uncommon",
+   "shape": "kunai",
+   "blade": [
+    "#6e7a8e",
+    "#2f3744"
+   ],
+   "handle": [
+    "#2a2a35",
+    "#14141b"
+   ],
+   "wrap": "#7a3cff",
+   "guard": {
+    "type": "bar",
+    "color": "#59607a"
+   },
+   "pommel": {
+    "type": "ring",
+    "color": "#9aa6ba"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "stage",
+    "level": 12
+   }
+  },
+  {
+   "id": "chef",
+   "name": "Chef's Knife",
+   "rarity": "uncommon",
+   "shape": "chef",
+   "blade": [
+    "#f2f5f8",
+    "#b7c2cf"
+   ],
+   "handle": [
+    "#26262b",
+    "#0f0f12"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#e0e0e0"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#e0e0e0"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 80
+   }
+  },
+  {
+   "id": "bowie",
+   "name": "Frontier Bowie",
+   "rarity": "uncommon",
+   "shape": "bowie",
+   "blade": [
+    "#e3d9c4",
+    "#9c8f78"
+   ],
+   "handle": [
+    "#8b5a2b",
+    "#5a3516"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#d1a23a"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#d1a23a"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 5
+   }
+  },
+  {
+   "id": "scimitar",
+   "name": "Desert Scimitar",
+   "rarity": "rare",
+   "shape": "scimitar",
+   "blade": [
+    "#fff2c9",
+    "#d6a840"
+   ],
+   "handle": [
+    "#1f4e8c",
+    "#102a4d"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "disc",
+    "color": "#d6a840"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#d6a840"
+   },
+   "gem": "#ff4d4d",
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 120
+   }
+  },
+  {
+   "id": "kris",
+   "name": "Wave Kris",
+   "rarity": "rare",
+   "shape": "kris",
+   "blade": [
+    "#c8d6ff",
+    "#6b7fd0"
+   ],
+   "handle": [
+    "#4b2a7a",
+    "#2a1546"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "hook",
+    "color": "#a98bff"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#a98bff"
+   },
+   "gem": "#ffd23f",
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 10
+   }
+  },
+  {
+   "id": "tanto",
+   "name": "Ronin Tanto",
+   "rarity": "rare",
+   "shape": "tanto",
+   "blade": [
+    "#eef2f7",
+    "#a3afbf"
+   ],
+   "handle": [
+    "#1c1c22",
+    "#0b0b0e"
+   ],
+   "wrap": "#c42b2b",
+   "guard": {
+    "type": "disc",
+    "color": "#b8892e"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#b8892e"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 130
+   }
+  },
+  {
+   "id": "machete",
+   "name": "Jungle Machete",
+   "rarity": "rare",
+   "shape": "machete",
+   "blade": [
+    "#cfe8c9",
+    "#7aa874"
+   ],
+   "handle": [
+    "#2c5e2e",
+    "#173818"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#587a50"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#587a50"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "stage",
+    "level": 25
+   }
+  },
+  {
+   "id": "rapier",
+   "name": "Silver Rapier",
+   "rarity": "rare",
+   "shape": "rapier",
+   "blade": [
+    "#ffffff",
+    "#b6c3d4"
+   ],
+   "handle": [
+    "#6a1b2d",
+    "#3d0e19"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "disc",
+    "color": "#d8dde6"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#d8dde6"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 140
+   }
+  },
+  {
+   "id": "katana",
+   "name": "Dawn Katana",
+   "rarity": "epic",
+   "shape": "katana",
+   "blade": [
+    "#ffffff",
+    "#a9b9d0"
+   ],
+   "handle": [
+    "#14141a",
+    "#050508"
+   ],
+   "wrap": "#d92e4a",
+   "guard": {
+    "type": "disc",
+    "color": "#e0b848"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#e0b848"
+   },
+   "gem": null,
+   "glow": null,
+   "trail": "#ffffff",
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 15
+   }
+  },
+  {
+   "id": "trident",
+   "name": "Sea Trident",
+   "rarity": "epic",
+   "shape": "trident",
+   "blade": [
+    "#a8f2ff",
+    "#2fa0c9"
+   ],
+   "handle": [
+    "#0e4a6b",
+    "#062b40"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#2fd0d0"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#7afcff"
+   },
+   "gem": "#7afcff",
+   "glow": null,
+   "trail": "#7afcff",
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 220
+   }
+  },
+  {
+   "id": "sword",
+   "name": "Knight's Sword",
+   "rarity": "epic",
+   "shape": "sword",
+   "blade": [
+    "#f0f3f8",
+    "#8d9bb0"
+   ],
+   "handle": [
+    "#5a1f1f",
+    "#2f0e0e"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "wings",
+    "color": "#d8b24a"
+   },
+   "pommel": {
+    "type": "gem",
+    "color": "#3fa7ff"
+   },
+   "gem": "#3fa7ff",
+   "glow": null,
+   "trail": null,
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 20
+   }
+  },
+  {
+   "id": "fang",
+   "name": "Crimson Fang",
+   "rarity": "epic",
+   "shape": "spike",
+   "blade": [
+    "#ff9aa8",
+    "#b0152e"
+   ],
+   "handle": [
+    "#2b0d12",
+    "#14060a"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "wings",
+    "color": "#ff5a6e"
+   },
+   "pommel": {
+    "type": "spike",
+    "color": "#ff5a6e"
+   },
+   "gem": null,
+   "glow": "#ff3355",
+   "trail": "#ff3355",
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 240
+   }
+  },
+  {
+   "id": "glaive",
+   "name": "Frost Glaive",
+   "rarity": "epic",
+   "shape": "glaive",
+   "blade": [
+    "#e8fbff",
+    "#7fd0f2"
+   ],
+   "handle": [
+    "#2c4f7c",
+    "#14294a"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "bar",
+    "color": "#bfe9ff"
+   },
+   "pommel": {
+    "type": "ball",
+    "color": "#bfe9ff"
+   },
+   "gem": null,
+   "glow": "#7fe3ff",
+   "trail": "#aef0ff",
+   "rainbow": false,
+   "unlock": {
+    "type": "stage",
+    "level": 40
+   }
+  },
+  {
+   "id": "solar",
+   "name": "Solar Blade",
+   "rarity": "legendary",
+   "shape": "sword",
+   "blade": [
+    "#fff3a8",
+    "#ffb020"
+   ],
+   "handle": [
+    "#7a2d00",
+    "#3d1500"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "disc",
+    "color": "#ffd35a"
+   },
+   "pommel": {
+    "type": "gem",
+    "color": "#ff7a00"
+   },
+   "gem": "#ff7a00",
+   "glow": "#ffc83d",
+   "trail": "#ffd35a",
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 25
+   }
+  },
+  {
+   "id": "void",
+   "name": "Void Reaper",
+   "rarity": "legendary",
+   "shape": "kris",
+   "blade": [
+    "#b88cff",
+    "#4a1c9e"
+   ],
+   "handle": [
+    "#120a24",
+    "#05020c"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "hook",
+    "color": "#8f5bff"
+   },
+   "pommel": {
+    "type": "spike",
+    "color": "#8f5bff"
+   },
+   "gem": "#ff4df0",
+   "glow": "#9a5cff",
+   "trail": "#c28bff",
+   "rainbow": false,
+   "unlock": {
+    "type": "apples",
+    "cost": 400
+   }
+  },
+  {
+   "id": "dragon",
+   "name": "Emerald Dragon",
+   "rarity": "legendary",
+   "shape": "scimitar",
+   "blade": [
+    "#9bffc8",
+    "#10a05a"
+   ],
+   "handle": [
+    "#0d3b26",
+    "#05190f"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "wings",
+    "color": "#3df59a"
+   },
+   "pommel": {
+    "type": "gem",
+    "color": "#ffea4d"
+   },
+   "gem": "#ffea4d",
+   "glow": "#3dffa0",
+   "trail": "#6dffb8",
+   "rainbow": false,
+   "unlock": {
+    "type": "boss",
+    "level": 30
+   }
+  },
+  {
+   "id": "celestial",
+   "name": "Celestial Katana",
+   "rarity": "legendary",
+   "shape": "katana",
+   "blade": [
+    "#ffffff",
+    "#ffffff"
+   ],
+   "handle": [
+    "#1a1a4a",
+    "#0a0a24"
+   ],
+   "wrap": null,
+   "guard": {
+    "type": "disc",
+    "color": "#ffffff"
+   },
+   "pommel": {
+    "type": "gem",
+    "color": "#ffffff"
+   },
+   "gem": "#ffffff",
+   "glow": "#ffffff",
+   "trail": "#ffffff",
+   "rainbow": true,
+   "unlock": {
+    "type": "apples",
+    "cost": 500
+   }
+  }
+ ]
+}

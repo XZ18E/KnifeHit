@@ -1,0 +1,2067 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "id": 1,
+   "type": "normal",
+   "knives": 5,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 80
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 5
+  },
+  {
+   "id": 2,
+   "type": "normal",
+   "knives": 6,
+   "prestuck": [],
+   "apples": [
+    20.7
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": -90
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 6
+  },
+  {
+   "id": 3,
+   "type": "normal",
+   "knives": 6,
+   "prestuck": [
+    172.7
+   ],
+   "apples": [
+    44.9,
+    333.7
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 83
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 6
+  },
+  {
+   "id": 4,
+   "type": "normal",
+   "knives": 7,
+   "prestuck": [
+    228.7
+   ],
+   "apples": [
+    352.5,
+    170.0
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 72,
+    "period": 3.2
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 7
+  },
+  {
+   "id": 5,
+   "type": "boss",
+   "knives": 10,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 98
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 0,
+   "reward_apples": 20,
+   "boss": {
+    "id": "pizza",
+    "name": "PIZZA",
+    "hp": 10,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": 98
+      },
+      "prestuck": [
+       8.2,
+       233.3
+      ],
+      "apples": [
+       183.0,
+       319.9
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "sine",
+       "base": 47,
+       "amp": 71,
+       "period": 3.9
+      },
+      "prestuck": [
+       181.8,
+       286.1,
+       332.5
+      ],
+      "apples": [
+       122.5
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "constant",
+       "speed": 148
+      },
+      "prestuck": [
+       164.0,
+       20.0,
+       216.7,
+       124.4
+      ],
+      "apples": [
+       52.8
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 6,
+   "type": "normal",
+   "knives": 8,
+   "prestuck": [
+    217.3
+   ],
+   "apples": [
+    7.5
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 73,
+    "period": 3.2
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 1,
+   "reward_apples": 8
+  },
+  {
+   "id": 7,
+   "type": "normal",
+   "knives": 8,
+   "prestuck": [
+    149.7
+   ],
+   "apples": [
+    293.1,
+    117.7,
+    176.6
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": -97
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 1,
+   "reward_apples": 8
+  },
+  {
+   "id": 8,
+   "type": "special",
+   "knives": 8,
+   "prestuck": [
+    157.2,
+    284.8
+   ],
+   "apples": [],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 102,
+    "go": 1.2,
+    "stop": 0.8
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 22
+   },
+   "theme": 1,
+   "skin": 1,
+   "reward_apples": 9
+  },
+  {
+   "id": 9,
+   "type": "hard",
+   "knives": 6,
+   "prestuck": [
+    133.8,
+    163.4,
+    233.2
+   ],
+   "apples": [
+    272.4,
+    59.0,
+    354.5
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": -124
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 1,
+   "reward_apples": 9
+  },
+  {
+   "id": 10,
+   "type": "boss",
+   "knives": 12,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -101
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 25,
+   "boss": {
+    "id": "cheese",
+    "name": "CHEESE",
+    "hp": 12,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -101
+      },
+      "prestuck": [
+       250.2,
+       49.4
+      ],
+      "apples": [
+       16.1,
+       340.6
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "constant",
+       "speed": 123
+      },
+      "prestuck": [
+       297.6,
+       140.0,
+       221.3
+      ],
+      "apples": [
+       258.9
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "sine",
+       "base": 62,
+       "amp": 94,
+       "period": 3.1
+      },
+      "prestuck": [
+       348.9,
+       321.5,
+       239.8,
+       266.5
+      ],
+      "apples": [
+       201.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 11,
+   "type": "normal",
+   "knives": 7,
+   "prestuck": [
+    118.4,
+    156.1
+   ],
+   "apples": [
+    357.8
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 102
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 2,
+   "reward_apples": 10
+  },
+  {
+   "id": 12,
+   "type": "normal",
+   "knives": 9,
+   "prestuck": [
+    230.6,
+    10.9
+   ],
+   "apples": [
+    258.3,
+    288.9,
+    133.2
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 102,
+    "go": 1.3,
+    "stop": 0.7
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 2,
+   "reward_apples": 11
+  },
+  {
+   "id": 13,
+   "type": "special",
+   "knives": 7,
+   "prestuck": [
+    342.0,
+    149.9,
+    224.5
+   ],
+   "apples": [
+    36.7,
+    312.3,
+    274.5
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 95,
+    "period": 2.7
+   },
+   "special": {
+    "type": "collect_apples",
+    "count": 2
+   },
+   "theme": 2,
+   "skin": 2,
+   "reward_apples": 11
+  },
+  {
+   "id": 14,
+   "type": "hard",
+   "knives": 9,
+   "prestuck": [
+    321.2,
+    239.6,
+    21.0,
+    208.6
+   ],
+   "apples": [
+    132.7,
+    275.8,
+    349.7
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 133,
+    "go": 1.3,
+    "stop": 0.8
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 2,
+   "reward_apples": 12
+  },
+  {
+   "id": 15,
+   "type": "boss",
+   "knives": 14,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 104
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 0,
+   "reward_apples": 30,
+   "boss": {
+    "id": "gear",
+    "name": "GEARHEAD",
+    "hp": 14,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": 104
+      },
+      "prestuck": [
+       131.1,
+       172.7
+      ],
+      "apples": [
+       270.6,
+       316.5
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "alternate",
+       "speed": 104,
+       "period": 2.1
+      },
+      "prestuck": [
+       60.2,
+       231.5,
+       311.5
+      ],
+      "apples": [
+       200.0
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 165,
+       "go": 1.2,
+       "stop": 0.6
+      },
+      "prestuck": [
+       123.9,
+       305.0,
+       259.9,
+       184.1
+      ],
+      "apples": [
+       55.7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 16,
+   "type": "normal",
+   "knives": 9,
+   "prestuck": [
+    350.8,
+    140.1,
+    214.8
+   ],
+   "apples": [
+    277.4,
+    312.1,
+    18.8
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": -46,
+    "amp": 69,
+    "period": 4.5
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 3,
+   "reward_apples": 13
+  },
+  {
+   "id": 17,
+   "type": "normal",
+   "knives": 8,
+   "prestuck": [
+    357.7,
+    191.7,
+    243.5
+   ],
+   "apples": [],
+   "rotation": {
+    "type": "alternate",
+    "speed": 98,
+    "period": 2.1
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 3,
+   "reward_apples": 13
+  },
+  {
+   "id": 18,
+   "type": "special",
+   "knives": 8,
+   "prestuck": [
+    325.6,
+    176.0,
+    221.6,
+    292.6
+   ],
+   "apples": [
+    54.5,
+    123.8
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 110,
+    "period": 2.1
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 22
+   },
+   "theme": 3,
+   "skin": 3,
+   "reward_apples": 14
+  },
+  {
+   "id": 19,
+   "type": "hard",
+   "knives": 8,
+   "prestuck": [
+    146.2,
+    275.1,
+    202.1,
+    30.8,
+    5.5
+   ],
+   "apples": [
+    306.8
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 119,
+    "period": 2.7
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 3,
+   "reward_apples": 14
+  },
+  {
+   "id": 20,
+   "type": "boss",
+   "knives": 16,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 107
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 35,
+   "boss": {
+    "id": "donut",
+    "name": "DONUT",
+    "hp": 16,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": 107
+      },
+      "prestuck": [
+       132.1,
+       56.2
+      ],
+      "apples": [
+       241.2,
+       277.8
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "sine",
+       "base": 52,
+       "amp": 77,
+       "period": 3.9
+      },
+      "prestuck": [
+       199.9,
+       1.2,
+       283.3
+      ],
+      "apples": [
+       240.3
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "alternate",
+       "speed": 148,
+       "period": 2.2
+      },
+      "prestuck": [
+       311.7,
+       129.9,
+       242.0,
+       177.7
+      ],
+      "apples": [
+       273.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 21,
+   "type": "normal",
+   "knives": 9,
+   "prestuck": [
+    215.5,
+    292.8,
+    144.8,
+    120.6
+   ],
+   "apples": [
+    57.5,
+    325.1,
+    178.5
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 122
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 15
+  },
+  {
+   "id": 22,
+   "type": "normal",
+   "knives": 9,
+   "prestuck": [
+    47.8,
+    226.5,
+    137.6,
+    282.1
+   ],
+   "apples": [
+    183.4,
+    314.3,
+    20.7
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 105,
+    "period": 3.0
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 16
+  },
+  {
+   "id": 23,
+   "type": "special",
+   "knives": 10,
+   "prestuck": [
+    155.0,
+    27.1,
+    61.0,
+    224.1,
+    360.0
+   ],
+   "apples": [
+    280.8,
+    317.1,
+    252.2
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 49,
+    "amp": 73,
+    "period": 3.5
+   },
+   "special": {
+    "type": "collect_apples",
+    "count": 2
+   },
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 16
+  },
+  {
+   "id": 24,
+   "type": "hard",
+   "knives": 10,
+   "prestuck": [
+    1.5,
+    278.7,
+    160.7,
+    247.1,
+    331.9
+   ],
+   "apples": [
+    196.0,
+    125.4,
+    59.8
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 163,
+    "go": 1.3,
+    "stop": 0.8
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 17
+  },
+  {
+   "id": 25,
+   "type": "boss",
+   "knives": 18,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -110
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 0,
+   "reward_apples": 40,
+   "boss": {
+    "id": "melon",
+    "name": "WATERMELON",
+    "hp": 18,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -110
+      },
+      "prestuck": [
+       217.8,
+       14.6,
+       266.5
+      ],
+      "apples": [
+       312.6,
+       120.7
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "sine",
+       "base": 50,
+       "amp": 76,
+       "period": 3.5
+      },
+      "prestuck": [
+       169.3,
+       37.3,
+       1.0,
+       326.2
+      ],
+      "apples": [
+       230.5
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "alternate",
+       "speed": 151,
+       "period": 3.3
+      },
+      "prestuck": [
+       157.4,
+       63.6,
+       184.1,
+       11.1,
+       126.1
+      ],
+      "apples": [
+       307.1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 26,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    3.5,
+    263.1,
+    312.8,
+    45.3,
+    225.0
+   ],
+   "apples": [
+    134.1,
+    189.6,
+    163.3
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 147,
+    "go": 1.3,
+    "stop": 0.6
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 1,
+   "reward_apples": 18
+  },
+  {
+   "id": 27,
+   "type": "normal",
+   "knives": 10,
+   "prestuck": [
+    228.5,
+    125.9,
+    64.7,
+    178.6,
+    358.0
+   ],
+   "apples": [
+    269.0
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 117,
+    "period": 2.1
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 1,
+   "reward_apples": 18
+  },
+  {
+   "id": 28,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    146.2,
+    221.9,
+    173.6,
+    17.5,
+    290.0
+   ],
+   "apples": [
+    319.1,
+    48.1
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 129
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 28
+   },
+   "theme": 5,
+   "skin": 1,
+   "reward_apples": 19
+  },
+  {
+   "id": 29,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    174.4,
+    314.2,
+    238.5,
+    271.5,
+    63.9
+   ],
+   "apples": [
+    1.3,
+    131.1,
+    211.1
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 144,
+    "period": 2.1
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 1,
+   "reward_apples": 19
+  },
+  {
+   "id": 30,
+   "type": "boss",
+   "knives": 20,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -113
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 45,
+   "boss": {
+    "id": "cookie",
+    "name": "COOKIE",
+    "hp": 20,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -113
+      },
+      "prestuck": [
+       131.7,
+       289.0,
+       30.8
+      ],
+      "apples": [
+       321.0,
+       222.5
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "sine",
+       "base": 53,
+       "amp": 79,
+       "period": 3.4
+      },
+      "prestuck": [
+       348.9,
+       28.5,
+       212.5,
+       178.7
+      ],
+      "apples": [
+       258.1
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "constant",
+       "speed": -169
+      },
+      "prestuck": [
+       268.3,
+       38.3,
+       358.3,
+       233.5,
+       192.3
+      ],
+      "apples": [
+       158.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 31,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    240.4,
+    293.8,
+    137.4,
+    319.9,
+    188.7
+   ],
+   "apples": [
+    16.8
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 58,
+    "amp": 88,
+    "period": 3.3
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 2,
+   "reward_apples": 20
+  },
+  {
+   "id": 32,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    212.6,
+    40.5,
+    136.9,
+    245.2,
+    294.2
+   ],
+   "apples": [
+    324.4
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 152,
+    "go": 1.3,
+    "stop": 0.8
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 2,
+   "reward_apples": 21
+  },
+  {
+   "id": 33,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    31.9,
+    125.4,
+    194.6,
+    290.0,
+    319.6
+   ],
+   "apples": [
+    254.5,
+    359.1,
+    221.8
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 148
+   },
+   "special": {
+    "type": "collect_apples",
+    "count": 2
+   },
+   "theme": 0,
+   "skin": 2,
+   "reward_apples": 21
+  },
+  {
+   "id": 34,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    48.2,
+    150.5,
+    282.2,
+    319.8,
+    191.4
+   ],
+   "apples": [
+    229.9,
+    356.8
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 69,
+    "amp": 104,
+    "period": 3.3
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 2,
+   "reward_apples": 22
+  },
+  {
+   "id": 35,
+   "type": "boss",
+   "knives": 22,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -116
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 0,
+   "reward_apples": 50,
+   "boss": {
+    "id": "pizza",
+    "name": "MEGA PIZZA",
+    "hp": 22,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -116
+      },
+      "prestuck": [
+       237.1,
+       16.1,
+       117.6
+      ],
+      "apples": [
+       304.0,
+       267.4
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 138,
+       "go": 1.1,
+       "stop": 0.5
+      },
+      "prestuck": [
+       239.4,
+       270.5,
+       21.4,
+       49.6
+      ],
+      "apples": [
+       163.3
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "alternate",
+       "speed": 157,
+       "period": 2.2
+      },
+      "prestuck": [
+       18.9,
+       152.6,
+       334.5,
+       297.0,
+       251.7
+      ],
+      "apples": [
+       194.1
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 36,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    55.3,
+    131.4,
+    257.0,
+    295.8,
+    195.9
+   ],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 146
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 3,
+   "reward_apples": 23
+  },
+  {
+   "id": 37,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    199.3,
+    231.7,
+    359.0,
+    39.9,
+    316.0
+   ],
+   "apples": [
+    145.1,
+    260.4
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 163,
+    "go": 1.3,
+    "stop": 0.9
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 3,
+   "reward_apples": 23
+  },
+  {
+   "id": 38,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    286.2,
+    193.6,
+    218.7,
+    333.1,
+    116.6
+   ],
+   "apples": [
+    41.8,
+    162.6
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 164,
+    "go": 1.5,
+    "stop": 0.8
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 28
+   },
+   "theme": 1,
+   "skin": 3,
+   "reward_apples": 24
+  },
+  {
+   "id": 39,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    323.0,
+    9.3,
+    139.2,
+    278.1,
+    65.2
+   ],
+   "apples": [
+    234.0
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 177
+   },
+   "special": null,
+   "theme": 1,
+   "skin": 3,
+   "reward_apples": 24
+  },
+  {
+   "id": 40,
+   "type": "boss",
+   "knives": 24,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 119
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 55,
+   "boss": {
+    "id": "cheese",
+    "name": "MEGA CHEESE",
+    "hp": 24,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": 119
+      },
+      "prestuck": [
+       205.5,
+       147.7,
+       334.7
+      ],
+      "apples": [
+       250.0,
+       20.1
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "constant",
+       "speed": -131
+      },
+      "prestuck": [
+       276.3,
+       154.1,
+       216.0,
+       30.1
+      ],
+      "apples": [
+       349.6
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "constant",
+       "speed": -179
+      },
+      "prestuck": [
+       223.1,
+       132.2,
+       339.9,
+       298.2,
+       20.0
+      ],
+      "apples": [
+       181.4
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 41,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    310.5,
+    357.5,
+    131.3,
+    217.9,
+    254.2
+   ],
+   "apples": [
+    56.4
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": -65,
+    "amp": 98,
+    "period": 4.4
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 25
+  },
+  {
+   "id": 42,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    175.2,
+    141.8,
+    199.6,
+    229.4,
+    41.3
+   ],
+   "apples": [
+    10.2,
+    292.6
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 167
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 26
+  },
+  {
+   "id": 43,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    264.3,
+    116.2,
+    218.2,
+    350.1,
+    313.0
+   ],
+   "apples": [
+    62.9,
+    25.7,
+    151.0,
+    179.9
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 146,
+    "period": 3.0
+   },
+   "special": {
+    "type": "collect_apples",
+    "count": 3
+   },
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 26
+  },
+  {
+   "id": 44,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    184.7,
+    144.3,
+    52.3,
+    218.6,
+    286.7
+   ],
+   "apples": [
+    322.2
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 212,
+    "go": 1.4,
+    "stop": 0.8
+   },
+   "special": null,
+   "theme": 2,
+   "skin": 0,
+   "reward_apples": 27
+  },
+  {
+   "id": 45,
+   "type": "boss",
+   "knives": 24,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -119
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 0,
+   "reward_apples": 60,
+   "boss": {
+    "id": "gear",
+    "name": "MEGA GEARHEAD",
+    "hp": 24,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -119
+      },
+      "prestuck": [
+       341.9,
+       242.7,
+       140.0
+      ],
+      "apples": [
+       195.5,
+       285.2
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 140,
+       "go": 1.6,
+       "stop": 0.6
+      },
+      "prestuck": [
+       167.0,
+       309.0,
+       59.5,
+       351.5
+      ],
+      "apples": [
+       212.2
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 175,
+       "go": 1.2,
+       "stop": 0.9
+      },
+      "prestuck": [
+       292.9,
+       130.7,
+       35.9,
+       204.3,
+       245.3
+      ],
+      "apples": [
+       166.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    330.2,
+    185.0,
+    20.9,
+    57.6,
+    291.4
+   ],
+   "apples": [
+    246.8,
+    117.9,
+    211.2
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": -73,
+    "amp": 110,
+    "period": 5.0
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 1,
+   "reward_apples": 28
+  },
+  {
+   "id": 47,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    349.7,
+    211.6,
+    63.3,
+    173.5,
+    304.4
+   ],
+   "apples": [
+    277.2
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 68,
+    "amp": 102,
+    "period": 3.4
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 1,
+   "reward_apples": 28
+  },
+  {
+   "id": 48,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    126.2,
+    291.1,
+    159.2,
+    184.2,
+    351.6
+   ],
+   "apples": [
+    249.4,
+    28.4,
+    57.8
+   ],
+   "rotation": {
+    "type": "stopgo",
+    "speed": 188,
+    "go": 1.1,
+    "stop": 0.8
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 28
+   },
+   "theme": 3,
+   "skin": 1,
+   "reward_apples": 29
+  },
+  {
+   "id": 49,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    194.4,
+    260.4,
+    125.0,
+    330.9,
+    52.6
+   ],
+   "apples": [
+    298.5,
+    225.8,
+    359.1
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 203
+   },
+   "special": null,
+   "theme": 3,
+   "skin": 1,
+   "reward_apples": 29
+  },
+  {
+   "id": 50,
+   "type": "boss",
+   "knives": 24,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 119
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 0,
+   "reward_apples": 65,
+   "boss": {
+    "id": "donut",
+    "name": "MEGA DONUT",
+    "hp": 24,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": 119
+      },
+      "prestuck": [
+       217.7,
+       285.0,
+       135.0
+      ],
+      "apples": [
+       178.3,
+       322.7
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 144,
+       "go": 1.2,
+       "stop": 0.8
+      },
+      "prestuck": [
+       253.7,
+       196.1,
+       30.4,
+       302.3
+      ],
+      "apples": [
+       122.0
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 190,
+       "go": 1.1,
+       "stop": 0.6
+      },
+      "prestuck": [
+       243.3,
+       184.0,
+       323.2,
+       46.1,
+       151.1
+      ],
+      "apples": [
+       287.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    210.7,
+    341.3,
+    31.8,
+    268.9,
+    124.0
+   ],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": 168
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 2,
+   "reward_apples": 30
+  },
+  {
+   "id": 52,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    157.1,
+    221.1,
+    294.4,
+    9.8,
+    258.7
+   ],
+   "apples": [
+    63.7,
+    325.0,
+    121.0
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": -68,
+    "amp": 103,
+    "period": 3.8
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 2,
+   "reward_apples": 31
+  },
+  {
+   "id": 53,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    207.8,
+    150.5,
+    58.4,
+    326.0,
+    0.4
+   ],
+   "apples": [
+    249.8,
+    278.0,
+    124.3,
+    31.3
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 71,
+    "amp": 107,
+    "period": 4.1
+   },
+   "special": {
+    "type": "collect_apples",
+    "count": 3
+   },
+   "theme": 4,
+   "skin": 2,
+   "reward_apples": 31
+  },
+  {
+   "id": 54,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    56.0,
+    271.9,
+    180.9,
+    150.8,
+    232.5
+   ],
+   "apples": [
+    312.6
+   ],
+   "rotation": {
+    "type": "alternate",
+    "speed": 181,
+    "period": 2.5
+   },
+   "special": null,
+   "theme": 4,
+   "skin": 2,
+   "reward_apples": 32
+  },
+  {
+   "id": 55,
+   "type": "boss",
+   "knives": 24,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -119
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 0,
+   "reward_apples": 70,
+   "boss": {
+    "id": "melon",
+    "name": "MEGA WATERMELON",
+    "hp": 24,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -119
+      },
+      "prestuck": [
+       153.9,
+       311.4,
+       278.5
+      ],
+      "apples": [
+       208.9,
+       35.2
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "constant",
+       "speed": 140
+      },
+      "prestuck": [
+       323.5,
+       49.3,
+       8.7,
+       156.1
+      ],
+      "apples": [
+       253.2
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "sine",
+       "base": 70,
+       "amp": 105,
+       "period": 3.3
+      },
+      "prestuck": [
+       116.9,
+       146.5,
+       307.2,
+       193.6,
+       19.4
+      ],
+      "apples": [
+       243.7
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": 56,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    246.9,
+    289.6,
+    188.9,
+    2.7,
+    119.4
+   ],
+   "apples": [
+    147.4
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": -178
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 3,
+   "reward_apples": 33
+  },
+  {
+   "id": 57,
+   "type": "normal",
+   "knives": 11,
+   "prestuck": [
+    212.2,
+    287.2,
+    19.8,
+    262.9,
+    158.0
+   ],
+   "apples": [
+    47.2,
+    341.8
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 68,
+    "amp": 102,
+    "period": 4.4
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 3,
+   "reward_apples": 33
+  },
+  {
+   "id": 58,
+   "type": "special",
+   "knives": 11,
+   "prestuck": [
+    337.9,
+    255.9,
+    308.3,
+    125.6,
+    183.8
+   ],
+   "apples": [
+    24.0
+   ],
+   "rotation": {
+    "type": "constant",
+    "speed": 178
+   },
+   "special": {
+    "type": "time_limit",
+    "seconds": 28
+   },
+   "theme": 5,
+   "skin": 3,
+   "reward_apples": 34
+  },
+  {
+   "id": 59,
+   "type": "hard",
+   "knives": 11,
+   "prestuck": [
+    36.1,
+    239.8,
+    310.9,
+    352.1,
+    154.8
+   ],
+   "apples": [
+    191.9
+   ],
+   "rotation": {
+    "type": "sine",
+    "base": 80,
+    "amp": 121,
+    "period": 4.8
+   },
+   "special": null,
+   "theme": 5,
+   "skin": 3,
+   "reward_apples": 34
+  },
+  {
+   "id": 60,
+   "type": "boss",
+   "knives": 24,
+   "prestuck": [],
+   "apples": [],
+   "rotation": {
+    "type": "constant",
+    "speed": -119
+   },
+   "special": null,
+   "theme": 0,
+   "skin": 0,
+   "reward_apples": 75,
+   "boss": {
+    "id": "cookie",
+    "name": "MEGA COOKIE",
+    "hp": 24,
+    "radius": 138,
+    "phases": [
+     {
+      "at": 1.0,
+      "rotation": {
+       "type": "constant",
+       "speed": -119
+      },
+      "prestuck": [
+       51.7,
+       119.3,
+       223.6
+      ],
+      "apples": [
+       2.6,
+       303.1
+      ]
+     },
+     {
+      "at": 0.66,
+      "rotation": {
+       "type": "constant",
+       "speed": 131
+      },
+      "prestuck": [
+       36.1,
+       240.5,
+       331.3,
+       142.4
+      ],
+      "apples": [
+       184.2
+      ]
+     },
+     {
+      "at": 0.33,
+      "rotation": {
+       "type": "stopgo",
+       "speed": 188,
+       "go": 1.6,
+       "stop": 0.7
+      },
+      "prestuck": [
+       330.2,
+       56.5,
+       357.8,
+       246.8,
+       130.5
+      ],
+      "apples": [
+       285.4
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
