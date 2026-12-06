@@ -76,11 +76,14 @@ jobs:
         if: always()
         run: |
           mkdir -p /tmp/logout
-          tail -n 300 build.log > /tmp/logout/build-log.txt || echo "no log" > /tmp/logout/build-log.txt
+          sed 's/\x1b\[[0-9;]*m//g' build.log | grep -v -E "^# +[A-Za-z0-9_.]+ += '" > /tmp/clean.log || true
+          wc -l /tmp/clean.log > /tmp/logout/info.txt
+          tail -n 120 /tmp/clean.log > /tmp/logout/build-log-tail.txt || true
+          grep -n -i -B10 -A6 -E "error:|Traceback|FAILED|fatal|No such file|undefined reference|not found" /tmp/clean.log | head -300 > /tmp/logout/build-log-errors.txt || true
           cd /tmp/logout
           git init -q
           git config user.email "ci@knifehit.local"
           git config user.name "ci"
-          git add build-log.txt
+          git add .
           git commit -qm "build log"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/build-log
