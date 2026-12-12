@@ -63,6 +63,9 @@ class GameScreen(Screen):
         self._dim = {}
         self.hp_shown = 1.0
 
+    def bg_theme(self):
+        return self.app.theme_for(self.cfg["theme"] if self.cfg else 0)
+
     # ----------------------------------------------------------- жизненный цикл
     def on_enter(self, level=1, **kw):
         self.level_no = max(1, int(level))
@@ -75,10 +78,11 @@ class GameScreen(Screen):
 
     def restart(self):
         self.app.audio.pause_music(False)
-        self.session = LevelSession(self.cfg, self.app.progress.selected())
+        lvl = dict(self.cfg)
+        lvl["skin"] = self.app.log_skin_for(lvl.get("skin", 0))
+        self.session = LevelSession(lvl, self.app.progress.selected())
         self.overlay = None
         self.paused = False
-        self.bg = gfx.make_background(self.cfg["theme"])
         self.is_boss = self.session.is_boss
         self.intro = 0.0 if self.is_boss else INTRO_TIME
         self.hp_shown = 1.0
@@ -196,7 +200,6 @@ class GameScreen(Screen):
         s = self.session
         t = s.target
         cam = (s.cam.x, s.cam.y)
-        surf.blit(self.bg, (0, 0))
         c = t.center
         if not s.target_broken:
             sh = gfx.target_shadow(t.radius)
@@ -231,14 +234,9 @@ class GameScreen(Screen):
         s.particles.draw(surf, cam[0], cam[1])
         self._draw_hud(surf)
         if s.flash > 0.01:
-            f = pygame.Surface((C.VIRTUAL_W, C.VIRTUAL_H))
-            f.fill((255, 255, 255))
-            f.set_alpha(int(150 * min(1, s.flash)))
-            surf.blit(f, (0, 0))
+            render.tint(surf, (255, 255, 255), 150 * min(1, s.flash))
         if s.red_flash > 0.01:
-            r = pygame.Surface((C.VIRTUAL_W, C.VIRTUAL_H), pygame.SRCALPHA)
-            r.fill((255, 30, 40, int(110 * min(1, s.red_flash))))
-            surf.blit(r, (0, 0))
+            render.tint(surf, (255, 30, 40), 110 * min(1, s.red_flash))
         if self.is_boss and self.intro < INTRO_TIME:
             self._draw_boss_intro(surf)
         if self.overlay is not None:
@@ -261,7 +259,7 @@ class GameScreen(Screen):
         s = self.session
         if self.is_boss:
             b = s.target
-            draw_text(surf, f"BOSS  {b.name}", 30, (270, 36), color=(255, 120, 100), outline=(60, 10, 20), ow=3)
+            draw_text(surf, f"BOSS  {b.name}", 28, (236, 36), color=(255, 120, 100), outline=(60, 10, 20), ow=3)
             r = pygame.Rect(80, 74, 380, 22)
             pygame.draw.rect(surf, (16, 8, 32), r.inflate(8, 8), border_radius=16)
             pygame.draw.rect(surf, (70, 30, 50), r, border_radius=12)
@@ -322,11 +320,18 @@ class GameScreen(Screen):
                 ic = gfx.draw_icon("skull", 22, (255, 120, 110) if lv >= n else (255, 190, 60))
                 surf.blit(ic, ic.get_rect(center=(x, y)))
 
+    def _band(self, alpha):
+        b = getattr(self, '_band_surf', None)
+        if b is None:
+            b = self._band_surf = pygame.Surface((540, 190))
+            b.fill((150, 10, 30))
+        b.set_alpha(alpha)
+        return b
+
     def _draw_boss_intro(self, surf):
         t = self.intro / INTRO_TIME
         a = min(1.0, t * 5) * min(1.0, (1 - t) * 5)
-        band = pygame.Surface((540, 190), pygame.SRCALPHA)
-        band.fill((150, 10, 30, int(210 * a)))
+        band = self._band(int(210 * a))
         surf.blit(band, (0, 385))
         pygame.draw.rect(surf, (255, 90, 80), (0, 385, 540, 5))
         pygame.draw.rect(surf, (255, 90, 80), (0, 570, 540, 5))

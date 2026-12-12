@@ -5,6 +5,7 @@ from game.game_state import ScreenId
 from game.utils import ease_out_back, ease_out_cubic
 from systems import graphics as gfx
 from systems.progression import RARITY_COLORS
+from ui import render
 from ui.text import draw_text
 from ui.widgets import Button
 
@@ -51,9 +52,7 @@ class WinOverlay:
             b.update(dt)
 
     def draw(self, surf):
-        dim = pygame.Surface((540, 960), pygame.SRCALPHA)
-        dim.fill((8, 4, 24, int(150 * min(1, self.t * 4))))
-        surf.blit(dim, (0, 0))
+        render.tint(surf, (8, 4, 24), 150 * min(1, self.t * 4))
         k = ease_out_back(min(1.0, self.t * 2.4))
         panel = gfx.make_panel(440, self.h, (30, 24, 66, 242), (255, 214, 120, 120), 30)
         scaled = pygame.transform.smoothscale(panel, (max(2, int(440 * k)), max(2, int(self.h * k))))
@@ -126,9 +125,7 @@ class LoseOverlay:
 
     def draw(self, surf):
         s = self.game.session
-        dim = pygame.Surface((540, 960), pygame.SRCALPHA)
-        dim.fill((30, 0, 10, int(150 * min(1, self.t * 4))))
-        surf.blit(dim, (0, 0))
+        render.tint(surf, (30, 0, 10), 150 * min(1, self.t * 4))
         k = ease_out_back(min(1.0, self.t * 2.4))
         panel = gfx.make_panel(440, self.h, (36, 20, 60, 242), (255, 110, 110, 120), 30)
         scaled = pygame.transform.smoothscale(panel, (max(2, int(440 * k)), max(2, int(self.h * k))))

@@ -6,15 +6,22 @@ import pygame
 from pygame import Surface, SRCALPHA
 import config as C
 from game.utils import mix, lighten, darken
-from systems import knife_art
+from systems import knife_art, asset_cache
 
 _cache = {}
 
 
-def cached(key, fn):
+def cached(key, fn, disk=True, opaque=False):
+    """Кеш в памяти -> кеш на диске -> рисуем заново (и сохраняем на диск)."""
     v = _cache.get(key)
     if v is None:
-        v = _cache[key] = fn()
+        if disk:
+            v = asset_cache.load(key, opaque)
+        if v is None:
+            v = fn()
+            if disk:
+                asset_cache.store(key, v)
+        _cache[key] = v
     return v
 
 
@@ -60,40 +67,61 @@ THEMES = [
 ]
 
 
+ART_H = 1300                                   # высота арта фона: хватает для самых вытянутых телефонов
+ART_OFF = (ART_H - C.VIRTUAL_H) // 2          # смещение «дизайн-области» 540x960 внутри арта
+THEME_NAMES = ["Dusk", "Lagoon", "Ember", "Forest", "Sunset", "Midnight"]
+
+
 def make_background(theme):
+    """Фон 540x1300: градиент, боке, лучи, кольца вокруг мишени, ромбовидный узор, виньетка."""
     def build():
         t = THEMES[theme % len(THEMES)]
-        w, h = C.VIRTUAL_W, C.VIRTUAL_H
+        w, h = C.VIRTUAL_W, ART_H
         bg = vgradient(w, h, t["top"], t["bottom"])
         rng = random.Random(theme * 31 + 7)
         ov = new_surface(w, h)
-        for _ in range(22):                                    # боке
-            r = rng.randint(26, 100)
-            pygame.draw.circle(ov, (*t["accent"], rng.randint(8, 22)), (rng.randint(0, w), rng.randint(0, h)), r)
         for i in range(-3, 9):                                 # диагональные лучи
             x = i * 90
-            pygame.draw.polygon(ov, (*t["accent"], 9), [(x, 0), (x + 46, 0), (x + 46 + 340, h), (x + 340, h)])
+            pygame.draw.polygon(ov, (*t["accent"], 9), [(x, 0), (x + 46, 0), (x + 46 + 380, h), (x + 380, h)])
+        for gx in range(0, w + 60, 54):                        # лёгкий ромбовидный узор
+            for gy in range(0, h + 60, 54):
+                ox = 27 if (gy // 54) % 2 else 0
+                pygame.draw.polygon(ov, (255, 255, 255, 11), [(gx + ox, gy - 4), (gx + ox + 4, gy), (gx + ox, gy + 4), (gx + ox - 4, gy)])
+        for _ in range(24):                                    # боке
+            r = rng.randint(26, 100)
+            pygame.draw.circle(ov, (*t["accent"], rng.randint(8, 22)), (rng.randint(0, w), rng.randint(0, h)), r)
+        cx, cy = C.TARGET_CENTER[0], C.TARGET_CENTER[1] + ART_OFF
+        for rr, a in ((205, 22), (265, 15), (335, 10), (415, 7)):   # «волны» вокруг мишени
+            pygame.draw.circle(ov, (*t["accent"], a), (cx, cy), rr, 3)
         bg.blit(ov, (0, 0))
-        spot = soft_blob(900, t["accent"], 70, 1.6)
-        bg.blit(spot, (C.TARGET_CENTER[0] - 450, C.TARGET_CENTER[1] - 450))
-        bg.blit(vignette(), (0, 0))
-        return bg.convert()
-    return cached(("bg", theme % len(THEMES)), build)
+        spot = soft_blob(900, t["accent"], 78, 1.6)
+        bg.blit(spot, (cx - 450, cy - 450))
+        floor = soft_blob(700, t["accent"], 46, 1.4)           # тёплое свечение снизу
+        bg.blit(floor, (270 - 350, ART_H - 330))
+        bg.blit(vignette((w, h)), (0, 0))
+        return bg
+    return cached(("bg2", theme % len(THEMES)), build, opaque=True)
 
 
-def vignette():
+def draw_background(surf, theme, virtual_h):
+    """Рисует фон на всю виртуальную поверхность 540xvirtual_h (дизайн-область по центру)."""
+    art = make_background(theme)
+    surf.blit(art, (0, -((ART_H - virtual_h) // 2)))
+
+
+def vignette(size):
     def build():
-        w, h = C.VIRTUAL_W, C.VIRTUAL_H
+        w, h = size
         s = new_surface(w, h)
-        steps = 40
+        steps = 44
         for i in range(steps):
             k = i / steps
-            a = int(120 * (1 - k) ** 2)
+            a = int(125 * (1 - k) ** 2)
             r = pygame.Rect(0, 0, int(w * (1.55 - 0.55 * k)), int(h * (1.35 - 0.35 * k)))
             r.center = (w // 2, h // 2)
-            pygame.draw.ellipse(s, (0, 0, 10, a), r)
+            pygame.draw.ellipse(s, (0, 0, 14, a), r)
         return s
-    return cached("vignette", build)
+    return cached(("vignette", size), build, disk=False)
 
 
 # =====================================================================
@@ -485,8 +513,8 @@ def knife_scaled(design, height):
     spr = knife_art.make_knife(design)
     h = int(height)
     w = max(2, int(spr.get_width() * h / spr.get_height()))
-    return cached(("knife_s", design.get("id"), h), lambda: pygame.transform.smoothscale(spr, (w, h)))
+    return cached(("knife_s", design.get("id"), h), lambda: pygame.transform.smoothscale(spr, (w, h)), disk=False)
 
 
 def rarity_glow(color, size):
-    return cached(("rglow", tuple(color), size), lambda: soft_blob(size, color, 130, 1.2))
+    return cached(("rglow", tuple(color), size), lambda: soft_blob(size, color, 130, 1.2), disk=False)

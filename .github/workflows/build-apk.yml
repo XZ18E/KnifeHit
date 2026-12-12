@@ -55,10 +55,14 @@ jobs:
             .buildozer
           key: buildozer-${{ hashFiles('buildozer.spec') }}
 
-      - name: Build APK
+      - name: Build APK (with one automatic retry)
         run: |
           set -o pipefail
-          buildozer -v android debug 2>&1 | tee build.log
+          for i in 1 2; do
+            if buildozer -v android debug 2>&1 | tee -a build.log; then break; fi
+            echo "Build attempt $i failed, retrying..." | tee -a build.log
+          done
+          ls bin/*.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
@@ -81,7 +85,7 @@ jobs:
           sed 's/\x1b\[[0-9;]*m//g' build.log | grep -v -E "^# +[A-Za-z0-9_.]+ += '" > /tmp/clean.log || true
           wc -l /tmp/clean.log > /tmp/logout/info.txt
           tail -n 120 /tmp/clean.log > /tmp/logout/build-log-tail.txt || true
-          grep -n -i -B10 -A6 -E "error:|Traceback|FAILED|fatal|No such file|undefined reference|not found" /tmp/clean.log | head -300 > /tmp/logout/build-log-errors.txt || true
+          grep -v -E "gcc|clang|Wno-|Werror|-Wformat" /tmp/clean.log | grep -n -i -B10 -A6 -E "error:|Traceback|FAILED|fatal|No such file|Could not|not found|What went wrong" | head -300 > /tmp/logout/build-log-errors.txt || true
           cd /tmp/logout
           git init -q
           git config user.email "ci@knifehit.local"

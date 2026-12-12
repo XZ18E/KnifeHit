@@ -21,13 +21,17 @@ def _find_font_path():
     return None
 
 
+BUNDLED_SCALE = 1.14           # Lilita One визуально мельче Arial Black
+
+
 def get_font(size):
     global _font_path
     if _font_path == "unset":
         _font_path = _find_font_path()
     f = _fonts.get(size)
     if f is None:
-        px = size if _font_path else int(size * 1.2)
+        bundled = bool(_font_path) and str(C.FONT_DIR) in str(_font_path)
+        px = int(size * BUNDLED_SCALE) if bundled else (size if _font_path else int(size * 1.2))
         try:
             f = pygame.font.Font(_font_path, px)
         except Exception:                                      # noqa: BLE001
@@ -77,3 +81,37 @@ def draw_text(surf, text, size, pos, anchor="center", color=(255, 255, 255), out
 
 def text_width(text, size):
     return get_font(int(size)).size(str(text))[0]
+
+
+def gradient_text(text, size, top, bottom, outline=(60, 24, 20), ow=None, shine=True):
+    """Текст с вертикальным градиентом, обводкой и бликом (для логотипа/заголовков)."""
+    ow = max(2, size // 17) if ow is None else ow
+    key = ("grad", text, size, top, bottom, outline, ow, shine)
+    img = _cache.get(key)
+    if img is not None:
+        return img
+    font = get_font(size)
+    base = font.render(text, True, (255, 255, 255))
+    w, h = base.get_size()
+    grad = pygame.Surface((w, h), pygame.SRCALPHA)
+    for y in range(h):
+        t = y / max(1, h - 1)
+        c = tuple(int(top[i] + (bottom[i] - top[i]) * t) for i in range(3))
+        pygame.draw.line(grad, c, (0, y), (w, y))
+    if shine:                                  # блик на верхней половине букв
+        hl = pygame.Surface((w, h // 2), pygame.SRCALPHA)
+        hl.fill((255, 255, 255, 50))
+        grad.blit(hl, (0, 0))
+    grad.blit(base, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
+    edge = font.render(text, True, outline)
+    out = pygame.Surface((w + 2 * ow, h + 2 * ow + ow + 3), pygame.SRCALPHA)
+    offs = [(dx, dy) for dx in range(-ow, ow + 1) for dy in range(-ow, ow + 1) if dx * dx + dy * dy <= ow * ow + 1]
+    for dx, dy in offs:
+        out.blit(edge, (ow + dx, ow + dy + ow + 3))
+    for dx, dy in offs:
+        out.blit(edge, (ow + dx, ow + dy))
+    out.blit(grad, (ow, ow))
+    if len(_cache) > 700:
+        _cache.clear()
+    _cache[key] = out
+    return out

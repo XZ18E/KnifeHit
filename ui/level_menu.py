@@ -7,6 +7,8 @@ from systems import graphics as gfx
 from ui.text import draw_text
 from ui.widgets import Button, ScrollArea, draw_apple_counter
 
+from ui.render import draw_edge_fades
+
 COLS, TILE, GAP = 5, 86, 10
 X0 = (540 - (COLS * TILE + (COLS - 1) * GAP)) // 2
 TOP = 110
@@ -19,11 +21,17 @@ class LevelMenu(Screen):
         self.t = 0.0
         self.scroll = ScrollArea((0, TOP, 540, 960 - TOP), 100)
         self.count = 60
+        self.is_boss = {}
+
+    def bg_theme(self):
+        return self.app.theme_for(5)
 
     def on_enter(self, **kw):
         cur = self.app.progress.current_level
         self.count = max(self.app.levels.count, cur + 4)
         self.count += (-self.count) % COLS
+        # тип уровня считаем один раз (раньше level_manager.get вызывался для каждой плитки каждый кадр)
+        self.is_boss = {n: self.app.levels.get(n)["type"] == "boss" for n in range(1, self.count + 1)}
         rows = self.count // COLS
         self.scroll.content_h = rows * (TILE + GAP) + 30
         row = (cur - 1) // COLS
@@ -65,7 +73,6 @@ class LevelMenu(Screen):
         self.scroll.update(dt)
 
     def draw(self, surf):
-        surf.blit(gfx.make_background(5), (0, 0))
         p = self.app.progress
         surf.set_clip(self.scroll.rect)
         off = int(self.scroll.offset)
@@ -73,7 +80,7 @@ class LevelMenu(Screen):
             r = self._tile_rect(n).move(0, TOP - off)
             if r.bottom < TOP or r.top > 960:
                 continue
-            boss = self.app.levels.get(n)["type"] == "boss"
+            boss = self.is_boss.get(n, False)
             done, cur, locked = p.is_completed(n), n == p.current_level, not p.is_level_unlocked(n)
             if locked:
                 top, bot, edge = (84, 88, 118), (56, 60, 88), (30, 32, 52)
@@ -105,10 +112,7 @@ class LevelMenu(Screen):
                     surf.blit(ic, ic.get_rect(center=(rr.centerx, rr.bottom - 18)))
         surf.set_clip(None)
         # шапка
-        head = pygame.Surface((540, TOP - 6), pygame.SRCALPHA)
-        for y in range(TOP - 6):
-            pygame.draw.line(head, (30, 30, 60, int(235 * (1 - y / (TOP - 6)) ** 0.6)), (0, y), (540, y))
-        surf.blit(head, (0, 0))
+        draw_edge_fades(surf, (30, 30, 60), TOP - 6)
         draw_text(surf, "LEVELS", 50, (270, 48), color=(255, 235, 170))
         done = len(p.d["completed_levels"])
         draw_text(surf, f"Cleared {done} / {self.app.levels.count}", 22, (270, 88), color=(220, 215, 255))

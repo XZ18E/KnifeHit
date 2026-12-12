@@ -10,7 +10,7 @@ from entities.apple import Apple
 from entities.particle import ParticleSystem
 from systems import graphics as gfx
 from ui import render
-from ui.text import draw_text
+from ui.text import draw_text, gradient_text
 from ui.widgets import Button, draw_apple_counter
 import config as C
 
@@ -26,12 +26,12 @@ class MainMenu(Screen):
         self.btn_play.pulse = True
         self.btn_knives = Button(app, (40, 770, 225, 68), "KNIVES", lambda: app.goto(ScreenId.COLLECTION), "blue", "knife", 28)
         self.btn_levels = Button(app, (275, 770, 225, 68), "LEVELS", lambda: app.goto(ScreenId.LEVELS), "green", "levels", 28)
-        self.btn_settings = Button(app, (40, 852, 330, 64), "SETTINGS", lambda: app.goto(ScreenId.SETTINGS), "gray", "gear", 28)
-        self.btn_exit = Button(app, (380, 852, 120, 64), "EXIT", self._exit, "red", None, 26)
-        self.buttons = [self.btn_play, self.btn_knives, self.btn_levels, self.btn_settings, self.btn_exit]
+        self.btn_style = Button(app, (40, 852, 225, 64), "STYLE", lambda: app.goto(ScreenId.STYLE), "primary", "star", 28)
+        self.btn_settings = Button(app, (275, 852, 225, 64), "SETTINGS", lambda: app.goto(ScreenId.SETTINGS), "gray", "gear", 26)
+        self.btn_exit = Button(app, (16, 16, 62, 58), "", self._exit, "red", "cross")
+        self.buttons = [self.btn_play, self.btn_knives, self.btn_levels, self.btn_style, self.btn_settings, self.btn_exit]
         if C.IS_ANDROID:                       # на телефоне выходят системной кнопкой
             self.buttons.remove(self.btn_exit)
-            self.btn_settings.rect.width = 460
         self.rng = random.Random()
         self.t = 0.0
         self.canvas = pygame.Surface((540, 540), pygame.SRCALPHA)
@@ -95,7 +95,6 @@ class MainMenu(Screen):
                 self.next_throw = 1.1
 
     def draw(self, surf):
-        surf.blit(gfx.make_background(0), (0, 0))
         k = self.app.design(self.design_id)
         spr = gfx.knife_sprite(k)
         # скрещённые ножи за логотипом
@@ -119,8 +118,10 @@ class MainMenu(Screen):
         small = pygame.transform.smoothscale(cv, (int(540 * DEMO_SCALE), int(540 * DEMO_SCALE)))
         surf.blit(small, small.get_rect(center=DEMO_SCREEN))
         bob = math.sin(self.t * 2.0) * 3
-        draw_text(surf, "KNIFE", 100, (270, 108 + bob), color=(255, 238, 186), outline=(70, 30, 20), ow=7)
-        draw_text(surf, "HIT", 132, (270, 214 + bob), color=(255, 126, 52), outline=(70, 30, 20), ow=8)
+        logo1 = gradient_text("KNIFE", 100, (255, 250, 220), (255, 205, 120), (70, 28, 22))
+        logo2 = gradient_text("HIT", 134, (255, 190, 90), (240, 90, 30), (70, 28, 22))
+        surf.blit(logo1, logo1.get_rect(center=(270, 108 + bob)))
+        surf.blit(logo2, logo2.get_rect(center=(270, 216 + bob)))
         p = self.app.progress
         draw_text(surf, f"STAGE {p.current_level}", 34, (270, 296), color=(255, 255, 255))
         total = max(self.app.levels.count, p.current_level)

@@ -6,6 +6,56 @@ from entities.knife import sprite_rotation, SPRITE_CENTER_FROM_TIP
 from game.utils import ease_out_back
 
 
+_overlays = {}
+_headers = {}
+
+
+def draw_edge_fades(surf, rgb, top_h, bottom_h=46):
+    """Градиенты под шапкой и над нижним краем на ВЕСЬ экран (включая поля), чтобы списки
+    уходили под них плавно, без жёсткой кромки на границе безопасной области."""
+    target = surf.get_parent() or surf
+    oy = surf.get_offset()[1] if surf.get_parent() else 0
+    top = header_fade(target.get_width(), oy + top_h, rgb)
+    target.blit(top, (0, 0))
+    bh = bottom_h + (target.get_height() - oy - surf.get_height())
+    bot = _headers.get(("bot", target.get_width(), bh, rgb))
+    if bot is None:
+        bot = pygame.Surface((target.get_width(), bh), pygame.SRCALPHA)
+        for y in range(bh):
+            pygame.draw.line(bot, (*rgb, int(235 * (y / bh) ** 0.8)), (0, y), (target.get_width(), y))
+        _headers[("bot", target.get_width(), bh, rgb)] = bot
+    target.blit(bot, (0, target.get_height() - bh))
+
+
+def header_fade(w, h, rgb):
+    """Полупрозрачный градиент под шапкой (строится один раз)."""
+    key = (w, h, rgb)
+    img = _headers.get(key)
+    if img is None:
+        img = pygame.Surface((w, h), pygame.SRCALPHA)
+        for y in range(h):
+            pygame.draw.line(img, (*rgb, int(235 * (1 - y / h) ** 0.6)), (0, y), (w, y))
+        _headers[key] = img
+    return img
+
+
+
+def tint(surf, rgb, alpha):
+    """Затемнение/вспышка на ВЕСЬ экран (включая поля вокруг дизайн-области).
+    Один кешированный Surface на цвет — без выделения памяти каждый кадр."""
+    if alpha <= 0:
+        return
+    target = surf.get_parent() or surf
+    key = (target.get_size(), tuple(rgb))
+    ov = _overlays.get(key)
+    if ov is None:
+        ov = pygame.Surface(target.get_size())
+        ov.fill(rgb)
+        _overlays[key] = ov
+    ov.set_alpha(min(255, int(alpha)))
+    target.blit(ov, (0, 0))
+
+
 def draw_knife(surf, sprite, tip, bx, by, wobble=0.0, flash=0.0, scale=1.0):
     """Нож с остриём в точке tip; (bx,by) — направление к рукояти. Качание — вокруг острия."""
     if wobble:

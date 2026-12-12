@@ -64,9 +64,20 @@ ui/                экраны: main_menu, level_menu, collection_menu, setting
                    game_screen, pause_menu, result_screens + widgets/text/render
 data/              levels.json (60 уровней), knives.json (24 ножа)
 assets/sounds/     сгенерированные WAV (если удалить — создадутся заново при запуске)
-tools/             generate_levels.py, build_knives_json.py, screenshots.py
+tools/             generate_levels.py, build_knives_json.py, screenshots.py, warm_cache.py, make_icons.py
 tests/             unittest: коллизии, сессия, 60 уровней ботом, сохранения, интеграционный прогон
 ```
+
+## Экран телефона, стиль и скорость
+* **Без чёрных полос.** Ширина логического экрана всегда 540, высота подбирается под пропорции экрана
+  (960…1300), поэтому на вытянутых телефонах 19.5:9 / 20:9 картинка заполняет всё. Игровая область 540×960 —
+  безопасная зона по центру, фон рисуется на весь экран (`game/display.py`).
+* **STYLE (персонализация).** Меню STYLE: фон (Auto + 6 тем) и вид бревна (Auto + 4). Выбор сохраняется и виден сразу.
+* **Шрифт** Lilita One (SIL OFL, лицензия в `assets/fonts/OFL.txt`) вместо системного.
+* **Загрузка и скорость.** Экран загрузки предзагружает графику по кадрам. Готовые спрайты лежат в
+  `assets/images/cache` (PNG), поэтому телефон не рисует их на лету. После любых правок графики:
+  увеличьте `CACHE_VERSION` в `systems/asset_cache.py` и выполните `python tools/warm_cache.py`.
+* **Иконка и заставка:** `python tools/make_icons.py` (иконка, адаптивная иконка Android, заставка).
 
 ## Как расширять
 * **Уровни**: `data/levels.json` (поля: `knives`, `prestuck` — углы воткнутых ножей, `apples`, `rotation`,

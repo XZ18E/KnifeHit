@@ -3,6 +3,7 @@ import pygame
 from game.game_state import Screen, ScreenId
 from game.input_manager import DOWN, UP, MOVE
 from systems import graphics as gfx
+from ui import render
 from ui.text import draw_text
 from ui.widgets import Button, Toggle, Slider
 import config as C
@@ -30,6 +31,9 @@ class SettingsMenu(Screen):
         self.confirm = False
         self.yes = Button(a, (110, 520, 150, 62), "YES", self._do_reset, "red", None, 30)
         self.no = Button(a, (280, 520, 150, 62), "NO", lambda: setattr(self, "confirm", False), "gray", None, 30)
+
+    def bg_theme(self):
+        return self.app.theme_for(5)
 
     def on_enter(self, **kw):
         self.confirm = False
@@ -68,7 +72,6 @@ class SettingsMenu(Screen):
         self.app.save.save()
 
     def draw(self, surf):
-        surf.blit(gfx.make_background(5), (0, 0))
         draw_text(surf, "SETTINGS", 50, (270, 54), color=(255, 235, 170))
         for t in self.toggles:
             t.draw(surf)
@@ -87,9 +90,7 @@ class SettingsMenu(Screen):
         draw_text(surf, "Knife Hit  •  made with Python + Pygame", 18, (270, 900), color=(150, 145, 195), ow=1)
         self.back.draw(surf)
         if self.confirm:
-            dim = pygame.Surface((540, 960), pygame.SRCALPHA)
-            dim.fill((0, 0, 0, 170))
-            surf.blit(dim, (0, 0))
+            render.tint(surf, (0, 0, 0), 170)
             surf.blit(gfx.make_panel(420, 270, (30, 24, 66, 245), (255, 120, 120, 120), 28), (60, 400))
             draw_text(surf, "Reset ALL progress?", 34, (270, 450), color=(255, 200, 190))
             draw_text(surf, "Apples, levels and knives", 22, (270, 488), color=(220, 215, 255), ow=1)

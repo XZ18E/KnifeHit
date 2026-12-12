@@ -16,7 +16,8 @@ DEFAULT_SAVE = {
     "apples": 0,
     "unlocked_knives": ["classic"],
     "selected_knife": "classic",
-    "settings": {"music": True, "sfx": True, "music_volume": 0.5, "sfx_volume": 0.8, "fullscreen": False},
+    "settings": {"music": True, "sfx": True, "music_volume": 0.5, "sfx_volume": 0.8, "fullscreen": False,
+                 "theme": -1, "log_skin": -1},
     "stats": {"games": 0, "wins": 0, "losses": 0, "throws": 0, "hits": 0, "apples_collected": 0,
               "bosses_defeated": 0, "best_level": 0, "play_time": 0.0},
 }
@@ -62,6 +63,8 @@ def sanitize(raw):
         s["music"] = _bool(st.get("music"), s["music"])
         s["sfx"] = _bool(st.get("sfx"), s["sfx"])
         s["fullscreen"] = _bool(st.get("fullscreen"), s["fullscreen"])
+        s["theme"] = _int(st.get("theme"), -1, -1, 5)
+        s["log_skin"] = _int(st.get("log_skin"), -1, -1, 3)
         s["music_volume"] = _float(st.get("music_volume"), s["music_volume"])
         s["sfx_volume"] = _float(st.get("sfx_volume"), s["sfx_volume"])
     stats = raw.get("stats")

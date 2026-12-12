@@ -2,6 +2,7 @@
 import pygame
 from game.game_state import ScreenId
 from systems import graphics as gfx
+from ui import render
 from ui.text import draw_text
 from ui.widgets import Button, Toggle
 
@@ -33,9 +34,7 @@ class PauseMenu:
             w.update(dt)
 
     def draw(self, surf):
-        dim = pygame.Surface((540, 960), pygame.SRCALPHA)
-        dim.fill((8, 4, 24, int(170 * self.t)))
-        surf.blit(dim, (0, 0))
+        render.tint(surf, (8, 4, 24), 170 * self.t)
         surf.blit(gfx.make_panel(440, 500, (30, 24, 66, 240), (255, 255, 255, 60), 30), (50, 240))
         draw_text(surf, "PAUSED", 56, (270, 285), color=(255, 235, 170))
         for w in self.widgets:

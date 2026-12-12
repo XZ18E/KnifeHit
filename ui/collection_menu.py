@@ -9,6 +9,8 @@ from systems.progression import RARITY_COLORS
 from ui.text import draw_text
 from ui.widgets import Button, ScrollArea, draw_apple_counter
 
+from ui.render import draw_edge_fades
+
 COLS, CARD_W, CARD_H, GAP = 3, 152, 196, 14
 X0 = (540 - (COLS * CARD_W + (COLS - 1) * GAP)) // 2
 GRID_TOP = 486
@@ -26,6 +28,9 @@ class CollectionMenu(Screen):
         self.toast = None
         self.bump = 0.0
         self._sil = {}
+
+    def bg_theme(self):
+        return self.app.theme_for(1)
 
     def on_enter(self, **kw):
         self.sel = self.app.progress.selected()
@@ -130,7 +135,6 @@ class CollectionMenu(Screen):
 
     # ------------------------------------------------------------
     def draw(self, surf):
-        surf.blit(gfx.make_background(1), (0, 0))
         p, cat = self.app.progress, self.app.catalog
         d = cat.get(self.sel)
         rc = RARITY_COLORS[d["rarity"]]
@@ -189,12 +193,9 @@ class CollectionMenu(Screen):
             else:
                 draw_text(surf, k["name"], 17, (r.centerx, r.y + 178), color=(240, 236, 255), ow=1)
         surf.set_clip(None)
-        head = pygame.Surface((540, 96), pygame.SRCALPHA)
-        for y in range(96):
-            pygame.draw.line(head, (24, 40, 70, int(240 * (1 - y / 96) ** 0.7)), (0, y), (540, y))
-        surf.blit(head, (0, 0))
-        draw_text(surf, "KNIVES", 50, (270, 44), color=(255, 235, 170))
-        draw_text(surf, f"{len(p.d['unlocked_knives'])} / {len(cat.knives)}", 22, (270, 82), color=(220, 215, 255))
+        draw_edge_fades(surf, (24, 40, 70), 96)
+        draw_text(surf, "KNIVES", 50, (252, 42), color=(255, 235, 170))
+        draw_text(surf, f"{len(p.d['unlocked_knives'])} / {len(cat.knives)}", 22, (252, 82), color=(220, 215, 255))
         draw_apple_counter(self.app, surf, 528, 44, p.apples, self.bump)
         self.back.draw(surf)
         if self.toast:

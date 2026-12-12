@@ -6,6 +6,8 @@ class ScreenId:
     LEVELS = "levels"
     COLLECTION = "collection"
     SETTINGS = "settings"
+    STYLE = "style"
+    LOADING = "loading"
     GAME = "game"
 
 
@@ -14,6 +16,10 @@ class Screen:
 
     def __init__(self, app):
         self.app = app
+
+    def bg_theme(self):
+        """Номер темы фона (рисует GameManager на весь экран, включая поля)."""
+        return self.app.theme_for(0)
 
     def on_enter(self, **kwargs):
         pass

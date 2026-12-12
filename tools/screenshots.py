@@ -20,6 +20,10 @@ C.get_save_dir = lambda: Path(tmp)
 from game.game_manager import GameManager                        # noqa: E402
 
 app = GameManager()
+if os.environ.get("PHONE"):                       # PHONE=1080x2400 — имитация телефона
+    w, h = map(int, os.environ["PHONE"].split("x"))
+    pygame.display.set_mode((w, h), pygame.RESIZABLE)
+    app.display.begin_frame()
 
 
 def run(frames, dt=1 / 60):
@@ -43,11 +47,13 @@ def goto(name, **kw):
     run(20)
 
 
-run(90); shot("01_menu")
+run(25); shot("00_loading")
+run(200); shot("01_menu")
 goto("levels"); shot("02_levels")
 app.progress.add_apples(400)
 goto("collection"); shot("03_collection")
 goto("settings"); shot("04_settings")
+goto("style"); shot("04b_style")
 d = app.save.data
 d["current_level"] = 8
 goto("game", level=3)

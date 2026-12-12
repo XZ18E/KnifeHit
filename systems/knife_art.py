@@ -242,9 +242,17 @@ _sprite_cache = {}
 
 
 def make_knife(d):
-    key = d.get("id")
-    spr = _sprite_cache.get(key)
+    import json
+    from systems import asset_cache
+    sig = json.dumps(d, sort_keys=True, default=str)
+    key = ("knife", d.get("id"), sig)
+    mem = d.get("id")
+    spr = _sprite_cache.get((mem, sig))
     if spr is not None:
+        return spr
+    spr = asset_cache.load(key)
+    if spr is not None:
+        _sprite_cache[(mem, sig)] = spr
         return spr
     big = Surface((W * S, H * S), SRCALPHA)
     hi, lo = col(d["blade"][0]), col(d["blade"][1])
@@ -256,7 +264,8 @@ def make_knife(d):
     y2 = _draw_handle(big, d, outline)
     _draw_pommel(big, d, y2, outline)
     spr = pygame.transform.smoothscale(big, (W, H))
-    _sprite_cache[key] = spr
+    _sprite_cache[(mem, sig)] = spr
+    asset_cache.store(key, spr)
     return spr
 
 
