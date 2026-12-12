@@ -1,0 +1,120 @@
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/collision.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/game_manager.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/level_session.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/input_manager.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/level_manager.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/game_state.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/level_generator.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/game/__init__.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/sound_synth.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/progression.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/audio_manager.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/knife_art.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/graphics.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/asset_cache.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/save_manager.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/systems/__init__.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/apple.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/boss.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/target.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/__init__.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/knife.py'...
+Compiling '/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/app/entities/particle.py'...
+[DEBUG]:   Remove directory and subdirectory /tmp/p4a-extra-env-96xhtl48
+[INFO]:    Detected highest available build tools version to be 37.0.0
+stty: 'standard input': Inappropriate ioctl for device
+[DEBUG]:   -> running gradlew clean assembleDebug
+[DEBUG]:   	Downloading https://services.gradle.org/distributions/gradle-8.0.2-all.zip
+[DEBUG]:   	...............................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................
+[DEBUG]:   	Unzipping /home/runner/.gradle/wrapper/dists/gradle-8.0.2-all/14bt34ptcsg1ikmfn78tdh1keu/gradle-8.0.2-all.zip to /home/runner/.gradle/wrapper/dists/gradle-8.0.2-all/14bt34ptcsg1ikmfn78tdh1keu
+[DEBUG]:   	Set executable permissions for: /home/runner/.gradle/wrapper/dists/gradle-8.0.2-all/14bt34ptcsg1ikmfn78tdh1keu/gradle-8.0.2/bin/gradle
+[DEBUG]:   	
+[DEBUG]:   	Welcome to Gradle 8.0.2!
+[DEBUG]:   	
+[DEBUG]:   	Here are the highlights of this release:
+[DEBUG]:   	 - Improvements to the Kotlin DSL
+[DEBUG]:   	 - Fine-grained parallelism from the first build with configuration cache
+[DEBUG]:   	 - Configurable Gradle user home cache cleanup
+[DEBUG]:   	
+[DEBUG]:   	For more details see https://docs.gradle.org/8.0.2/release-notes.html
+[DEBUG]:   	
+[DEBUG]:   	Starting a Gradle Daemon (subsequent builds will be faster)
+[DEBUG]:   	> Task :clean UP-TO-DATE
+[DEBUG]:   	> Task :preBuild UP-TO-DATE
+[DEBUG]:   	> Task :preDebugBuild UP-TO-DATE
+[DEBUG]:   	> Task :mergeDebugNativeDebugMetadata NO-SOURCE
+[DEBUG]:   	> Task :checkDebugAarMetadata
+[DEBUG]:   	> Task :generateDebugResValues
+[DEBUG]:   	> Task :javaPreCompileDebug
+[DEBUG]:   	> Task :mapDebugSourceSetPaths
+[DEBUG]:   	> Task :generateDebugResources
+[DEBUG]:   	> Task :packageDebugResources
+[DEBUG]:   	> Task :mergeDebugResources
+[DEBUG]:   	> Task :createDebugCompatibleScreenManifests
+[DEBUG]:   	> Task :extractDeepLinksDebug
+[DEBUG]:   	> Task :parseDebugLocalResources
+[DEBUG]:   	
+[DEBUG]:   	> Task :processDebugMainManifest
+[DEBUG]:   	/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/dists/knifehit/src/main/AndroidManifest.xml:53:18-50 Warning:
+[DEBUG]:   		android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+[DEBUG]:   	The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+[DEBUG]:   	
+[DEBUG]:   	> Task :processDebugManifest
+[DEBUG]:   	> Task :mergeDebugShaders
+[DEBUG]:   	> Task :compileDebugShaders NO-SOURCE
+[DEBUG]:   	> Task :generateDebugAssets UP-TO-DATE
+[DEBUG]:   	> Task :mergeDebugAssets
+[DEBUG]:   	> Task :processDebugJavaRes NO-SOURCE
+[DEBUG]:   	> Task :processDebugManifestForPackage
+[DEBUG]:   	> Task :mergeDebugJavaResource
+[DEBUG]:   	> Task :compressDebugAssets
+[DEBUG]:   	> Task :desugarDebugFileDependencies
+[DEBUG]:   	> Task :checkDebugDuplicateClasses
+[DEBUG]:   	> Task :mergeDebugJniLibFolders
+[DEBUG]:   	> Task :mergeExtDexDebug
+[DEBUG]:   	> Task :mergeLibDexDebug
+[DEBUG]:   	> Task :processDebugResources
+[DEBUG]:   	> Task :mergeDebugNativeLibs
+[DEBUG]:   	> Task :validateSigningDebug
+[DEBUG]:   	
+[DEBUG]:   	> Task :compileDebugJavaWithJavac
+[DEBUG]:   	Note: Some input files use or override a deprecated API.
+[DEBUG]:   	Note: Recompile with -Xlint:deprecation for details.
+[DEBUG]:   	
+[DEBUG]:   	> Task :dexBuilderDebug
+[DEBUG]:   	> Task :writeDebugAppMetadata
+[DEBUG]:   	> Task :writeDebugSigningConfigVersions
+[DEBUG]:   	> Task :mergeProjectDexDebug
+[DEBUG]:   	> Task :stripDebugDebugSymbols
+[DEBUG]:   	> Task :packageDebug
+[DEBUG]:   	> Task :createDebugApkListingFileRedirect
+[DEBUG]:   	> Task :assembleDebug
+[DEBUG]:   	
+[DEBUG]:   	Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[DEBUG]:   	
+[DEBUG]:   	You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[DEBUG]:   	
+[DEBUG]:   	See https://docs.gradle.org/8.0.2/userguide/command_line_interface.html#sec:command_line_warnings
+[DEBUG]:   	
+[DEBUG]:   	BUILD SUCCESSFUL in 27s
+[DEBUG]:   	33 actionable tasks: 32 executed, 1 up-to-date
+[INFO]:    <- directory context /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/python-for-android
+[DEBUG]:   All possible dists: [<Distribution: name knifehit with recipes (hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, pygame, six, pyjnius, android)>]
+[DEBUG]:   Dist matching name and arch: [<Distribution: name knifehit with recipes (hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, pygame, six, pyjnius, android)>]
+[DEBUG]:   Dist matching ndk_api and recipe: [<Distribution: name knifehit with recipes (hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, pygame, six, pyjnius, android)>]
+[INFO]:    Of the existing distributions, the following meet the given requirements:
+[INFO]:    	knifehit: min API 24, includes recipes (hostpython3, jpeg, libffi, openssl, png, sdl2_image, sdl2_mixer, sdl2_ttf, sqlite3, python3, sdl2, setuptools, pygame, six, pyjnius, android), built for archs (arm64-v8a)
+[INFO]:    knifehit has compatible recipes, using this one
+[INFO]:    # Copying android package to current directory
+[INFO]:    # Android package filename not found in build output. Guessing...
+[INFO]:    # Found android package file: /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/dists/knifehit/build/outputs/apk/debug/knifehit-debug.apk
+[INFO]:    # Add version number to android package
+[INFO]:    # Android package renamed to knifehit-debug-1.1.0.apk
+stty: 'standard input': Inappropriate ioctl for device
+[DEBUG]:   -> running cp /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/dists/knifehit/build/outputs/apk/debug/knifehit-debug.apk knifehit-debug-1.1.0.apk
+No setup.py/pyproject.toml used, copying full private data into .apk.
+Applying Java source code patches...
+Applying patch: src/patches/SDLActivity.java.patch
+# Copy /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/dists/knifehit/build/outputs/apk/debug/knifehit-debug.apk to /home/runner/work/KnifeHit/KnifeHit/bin/knifehit-1.1.0-arm64-v8a-debug.apk
+# Android packaging done!
+# APK knifehit-1.1.0-arm64-v8a-debug.apk available in the bin directory

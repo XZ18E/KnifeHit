@@ -1,0 +1,300 @@
+208-# Run 'unzip -q /home/runner/.buildozer/android/platform/android-ndk-r25b-linux.zip' ...
+209-# Cwd /home/runner/.buildozer/android/platform
+210-# Rename /home/runner/.buildozer/android/platform/android-ndk-r25b to /home/runner/.buildozer/android/platform/android-ndk-r25b
+211-# Android NDK installation done.
+212-# Installing/updating SDK platform tools if necessary
+213-# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', 'platform-tools']
+214-# Cwd /home/runner/.buildozer/android/platform/android-sdk
+215-# Run (expect) ['/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager', '--sdk_root=/home/runner/.buildozer/android/platform/android-sdk', '--update']
+216-# Cwd /home/runner/.buildozer/android/platform/android-sdk
+217-# Updating SDK build tools if necessary
+218:# build-tools folder not found /home/runner/.buildozer/android/platform/android-sdk/build-tools
+219-# Run '/home/runner/.buildozer/android/platform/android-sdk/tools/bin/sdkmanager --sdk_root=/home/runner/.buildozer/android/platform/android-sdk --list' ...
+220-# Cwd /home/runner/.buildozer/android/platform/android-sdk
+221-Loading package information...                                                  Loading local repository...                                                     [=========                              ] 25% Loading local repository...       [=========                              ] 25% Fetch remote repository...        [==========                             ] 27% Fetch remote repository...        [============                           ] 32% Fetch remote repository...        [=============                          ] 33% Fetch remote repository...        [=============                          ] 35% Fetch remote repository...        [==============                         ] 36% Fetch remote repository...        [==============                         ] 38% Fetch remote repository...        [===============                        ] 39% Fetch remote repository...        [================                       ] 41% Fetch remote repository...        [================                       ] 42% Fetch remote repository...        [=================                      ] 44% Fetch remote repository...        [==================                     ] 45% Fetch remote repository...        [==================                     ] 47% Fetch remote repository...        [===================                    ] 48% Fetch remote repository...        [===================                    ] 50% Fetch remote repository...        [====================                   ] 51% Fetch remote repository...        [=====================                  ] 53% Fetch remote repository...        [=====================                  ] 54% Fetch remote repository...        [======================                 ] 56% Fetch remote repository...        [======================                 ] 57% Fetch remote repository...        [=======================                ] 59% Fetch remote repository...        [========================               ] 60% Fetch remote repository...        [========================               ] 62% Fetch remote repository...        [=========================              ] 63% Fetch remote repository...        [=========================              ] 65% Fetch remote repository...        [==========================             ] 66% Fetch remote repository...        [===========================            ] 68% Fetch remote repository...        [===========================            ] 69% Fetch remote repository...        [============================           ] 71% Fetch remote repository...        [============================           ] 72% Fetch remote repository...        [=============================          ] 74% Fetch remote repository...        [=============================          ] 75% Fetch remote repository...        [=============================          ] 75% Computing updates...              [=======================================] 100% Computing updates...             Installed packages:
+222-  Path           | Version | Description                | Location       
+223-  -------        | ------- | -------                    | -------        
+224-  platform-tools | 37.0.3  | Android SDK Platform-Tools | platform-tools/
+--
+2056-[DEBUG]:   		-DVPATH='"/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3"' \
+2057-[DEBUG]:   		-o Modules/getpath.o /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Modules/getpath.c
+2058-[DEBUG]:   	/usr/bin/install -c -m 644 /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Tools/gdb/libpython.py python-gdb.py
+2059-[DEBUG]:   	sed -e "s,@EXENAME@,/usr/local/bin/python3.10," < /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Misc/python-config.in >python-config.py
+2060-[DEBUG]:   	LC_ALL=C sed -e 's,\$(\([A-Za-z0-9_]*\)),\$\{\1\},g' < Misc/python-config.sh >python-config
+2061-[DEBUG]:   	      -DGITVERSION="\"`LC_ALL=C `\"" \
+2062-[DEBUG]:   	      -DGITTAG="\"`LC_ALL=C `\"" \
+2063-[DEBUG]:   	      -DGITBRANCH="\"`LC_ALL=C `\"" \
+2064-[DEBUG]:   	      -o Modules/getbuildinfo.o /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Modules/getbuildinfo.c
+2065-[DEBUG]:   	rm -f libpython3.10.a
+2066:[DEBUG]:   	ar rcs libpython3.10.a Modules/getbuildinfo.o Parser/token.o  Parser/pegen.o Parser/parser.o Parser/string_parser.o Parser/peg_api.o Parser/myreadline.o Parser/tokenizer.o Objects/abstract.o Objects/accu.o Objects/boolobject.o Objects/bytes_methods.o Objects/bytearrayobject.o Objects/bytesobject.o Objects/call.o Objects/capsule.o Objects/cellobject.o Objects/classobject.o Objects/codeobject.o Objects/complexobject.o Objects/descrobject.o Objects/enumobject.o Objects/exceptions.o Objects/genericaliasobject.o Objects/genobject.o Objects/fileobject.o Objects/floatobject.o Objects/frameobject.o Objects/funcobject.o Objects/interpreteridobject.o Objects/iterobject.o Objects/listobject.o Objects/longobject.o Objects/dictobject.o Objects/odictobject.o Objects/memoryobject.o Objects/methodobject.o Objects/moduleobject.o Objects/namespaceobject.o Objects/object.o Objects/obmalloc.o Objects/picklebufobject.o Objects/rangeobject.o Objects/setobject.o Objects/sliceobject.o Objects/structseq.o Objects/tupleobject.o Objects/typeobject.o Objects/unicodeobject.o Objects/unicodectype.o Objects/unionobject.o Objects/weakrefobject.o Python/_warnings.o Python/Python-ast.o Python/asdl.o Python/ast.o Python/ast_opt.o Python/ast_unparse.o Python/bltinmodule.o Python/ceval.o Python/codecs.o Python/compile.o Python/context.o Python/dynamic_annotations.o Python/errors.o Python/frozenmain.o Python/future.o Python/getargs.o Python/getcompiler.o Python/getcopyright.o Python/getplatform.o Python/getversion.o Python/hamt.o Python/hashtable.o Python/import.o Python/importdl.o Python/initconfig.o Python/marshal.o Python/modsupport.o Python/mysnprintf.o Python/mystrtoul.o Python/pathconfig.o Python/preconfig.o Python/pyarena.o Python/pyctype.o Python/pyfpe.o Python/pyhash.o Python/pylifecycle.o Python/pymath.o Python/pystate.o Python/pythonrun.o Python/pytime.o Python/bootstrap_hash.o Python/structmember.o Python/symtable.o Python/sysmodule.o Python/thread.o Python/traceback.o Python/getopt.o Python/pystrcmp.o Python/pystrtod.o Python/pystrhex.o Python/dtoa.o Python/formatter_unicode.o Python/fileutils.o Python/suggestions.o Python/dynload_shlib.o    Modules/config.o Modules/getpath.o Modules/main.o Modules/gcmodule.o Modules/posixmodule.o  Modules/errnomodule.o  Modules/pwdmodule.o  Modules/_sre.o  Modules/_codecsmodule.o  Modules/_weakref.o  Modules/_functoolsmodule.o  Modules/_operator.o  Modules/_collectionsmodule.o  Modules/_abc.o  Modules/itertoolsmodule.o  Modules/atexitmodule.o  Modules/signalmodule.o  Modules/_stat.o  Modules/timemodule.o  Modules/_threadmodule.o  Modules/_localemodule.o  Modules/_iomodule.o Modules/iobase.o Modules/fileio.o Modules/bytesio.o Modules/bufferedio.o Modules/textio.o Modules/stringio.o  Modules/faulthandler.o  Modules/_tracemalloc.o  Modules/symtablemodule.o  Modules/xxsubtype.o Python/frozen.o
+2067-[DEBUG]:   	./python -E -S -m sysconfig --generate-posix-vars ;\
+2068-[DEBUG]:   	if test $? -ne 0 ; then \
+2069:[DEBUG]:   		echo "generate-posix-vars failed" ; \
+2070-[DEBUG]:   		rm -f ./pybuilddir.txt ; \
+2071-[DEBUG]:   		exit 1 ; \
+2072-[DEBUG]:   	fi
+2073-[DEBUG]:   	running build
+2074-[DEBUG]:   	running build_ext
+2075-[DEBUG]:   	INFO: Can't locate Tcl/Tk libs and/or headers
+--
+2227-[DEBUG]:   	    inlined from ‘_mpd_to_string’ at /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Modules/_decimal/libmpdec/io.c:501:22:
+2228-[DEBUG]:   	/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Modules/_decimal/libmpdec/io.c:348:40: warning: array subscript 0 is outside array bounds of ‘char[0]’ [-Warray-bounds=]
+2229-[DEBUG]:   	  348 |         if (s == dot) *s++ = '.'; *s++ = '0' + (char)(x / d); x %= d
+2230-[DEBUG]:   	      |                                   ~~~~~^~~~~~~~~~~~~~~~~~~~~
+2231-[DEBUG]:   	/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/Modules/_decimal/libmpdec/io.c:356:14: note: in expansion of macro ‘EXTRACT_DIGIT’
+2232-[DEBUG]:   	  356 |     case 18: EXTRACT_DIGIT(s, x, 100000000000000000ULL, dot);
+2233-[DEBUG]:   	      |              ^~~~~~~~~~~~~
+2234-[DEBUG]:   	In function ‘_mpd_to_string’:
+2235-[DEBUG]:   	cc1: note: source object is likely at address zero
+2236-[DEBUG]:   	
+2237:[DEBUG]:   	The necessary bits to build these optional modules were not found:
+2238-[DEBUG]:   	_bz2                  _dbm                  _gdbm
+2239-[DEBUG]:   	_lzma                 _tkinter              _uuid
+2240-[DEBUG]:   	nis                   readline
+2241-[DEBUG]:   	To find the necessary bits, look in setup.py in detect_modules() for the module's name.
+2242-[DEBUG]:   	
+2243-[DEBUG]:   	
+--
+2261-[DEBUG]:   -> running cp /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/python /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/python3
+2262-[INFO]:    <- directory context /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/python-for-android
+2263-[INFO]:    Building jpeg for arm64-v8a
+2264-[INFO]:    -> directory context /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/jpeg/arm64-v8a__ndk_target_24/jpeg
+2265-stty: 'standard input': Inappropriate ioctl for device
+2266-[DEBUG]:   -> running rm -f CMakeCache.txt CMakeFiles/
+2267-stty: 'standard input': Inappropriate ioctl for device
+2268-[DEBUG]:   	CMake Warning:
+2269-[DEBUG]:   	  No source or binary directory provided.  Both will be assumed to be the
+2270-[DEBUG]:   	  same as the current working directory, but note that this warning will
+2271:[DEBUG]:   	  become a fatal error in future CMake releases.
+2272-[DEBUG]:   	
+2273-[DEBUG]:   	
+2274-[DEBUG]:   	CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+2275-[DEBUG]:   	  Compatibility with CMake < 3.10 will be removed from a future version of
+2276-[DEBUG]:   	  CMake.
+2277-[DEBUG]:   	
+--
+2362-[DEBUG]:   	-- Shared libraries disabled (ENABLE_SHARED = 0)
+2363-[DEBUG]:   	-- Static libraries enabled (ENABLE_STATIC = 1)
+2364-[DEBUG]:   	-- 12-bit JPEG support disabled (WITH_12BIT = 0)
+2365-[DEBUG]:   	-- Arithmetic decoding support enabled (WITH_ARITH_DEC = 1)
+2366-[DEBUG]:   	-- Arithmetic encoding support enabled (WITH_ARITH_ENC = 1)
+2367-[DEBUG]:   	-- TurboJPEG API library enabled (WITH_TURBOJPEG = 1)
+2368-[DEBUG]:   	-- TurboJPEG Java wrapper disabled (WITH_JAVA = 0)
+2369-[DEBUG]:   	-- In-memory source/destination managers enabled (WITH_MEM_SRCDST = 1)
+2370-[DEBUG]:   	-- Emulating libjpeg API/ABI v6.2 (WITH_JPEG7 = 0, WITH_JPEG8 = 0)
+2371-[DEBUG]:   	-- libjpeg API shared library version = 62.3.0
+2372:[DEBUG]:   	-- Linker flags = -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Wl,--gc-sections -Wl,--no-undefined -Qunused-arguments -Wl,--gc-sections
+2373-[DEBUG]:   	-- Looking for sys/types.h
+2374-[DEBUG]:   	CMake Deprecation Warning at /home/runner/.buildozer/android/platform/android-ndk-r25b/build/cmake/android.toolchain.cmake:34 (cmake_minimum_required):
+2375-[DEBUG]:   	  Compatibility with CMake < 3.10 will be removed from a future version of
+2376-[DEBUG]:   	  CMake.
+2377-[DEBUG]:   	
+2378-[DEBUG]:   	  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+--
+9287-[DEBUG]:   	rm -f /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_24/sqlite3/libs/arm64-v8a/*
+9288-[DEBUG]:   	[arm64-v8a] Compile        : sqlite3 <= sqlite3.c
+9289-[DEBUG]:   	rm -f /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_24/sqlite3/obj/local/arm64-v8a/objs-debug/sqlite3/sqlite3.o
+9290-[DEBUG]:   	[arm64-v8a] SharedLibrary  : libsqlite3.so
+9291-[DEBUG]:   	[arm64-v8a] Install        : libsqlite3.so => libs/arm64-v8a/libsqlite3.so
+9292-[DEBUG]:   	install -p /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_24/sqlite3/obj/local/arm64-v8a/libsqlite3.so /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_24/sqlite3/libs/arm64-v8a/libsqlite3.so
+9293-[DEBUG]:   	/home/runner/.buildozer/android/platform/android-ndk-r25b/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip --strip-unneeded  /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/sqlite3/arm64-v8a__ndk_target_24/sqlite3/libs/arm64-v8a/libsqlite3.so
+9294-[INFO]:    <- directory context /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/python-for-android
+9295-[INFO]:    Building python3 for arm64-v8a
+9296-[DEBUG]:   Create directory /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build
+9297:[WARNING]: lld not found, linking without it. Consider installing lld if linker errors occur.
+9298-[INFO]:    Activating flags for sqlite3
+9299-[INFO]:    Activating flags for libffi
+9300-[INFO]:    Activating flags for openssl
+9301-[INFO]:    Activating flags for android's zlib
+9302-[INFO]:    -> directory context /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build
+9303-stty: 'standard input': Inappropriate ioctl for device
+--
+10085-[DEBUG]:   	    Py_ssize_t written = 0;
+10086-[DEBUG]:   	               ^
+10087-[DEBUG]:   	2 warnings generated.
+10088-[DEBUG]:   	      -DGITVERSION="\"`LC_ALL=C `\"" \
+10089-[DEBUG]:   	      -DGITTAG="\"`LC_ALL=C `\"" \
+10090-[DEBUG]:   	      -DGITBRANCH="\"`LC_ALL=C `\"" \
+10091-[DEBUG]:   	       \
+10092-[DEBUG]:   	       \
+10093-[DEBUG]:   	      -o Modules/getbuildinfo.o /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Modules/getbuildinfo.c
+10094-[DEBUG]:   	rm -f libpython3.10.a
+10095:[DEBUG]:   	/home/runner/.buildozer/android/platform/android-ndk-r25b/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar rcs libpython3.10.a Modules/getbuildinfo.o Parser/token.o  Parser/pegen.o Parser/parser.o Parser/string_parser.o Parser/peg_api.o Parser/myreadline.o Parser/tokenizer.o Objects/abstract.o Objects/accu.o Objects/boolobject.o Objects/bytes_methods.o Objects/bytearrayobject.o Objects/bytesobject.o Objects/call.o Objects/capsule.o Objects/cellobject.o Objects/classobject.o Objects/codeobject.o Objects/complexobject.o Objects/descrobject.o Objects/enumobject.o Objects/exceptions.o Objects/genericaliasobject.o Objects/genobject.o Objects/fileobject.o Objects/floatobject.o Objects/frameobject.o Objects/funcobject.o Objects/interpreteridobject.o Objects/iterobject.o Objects/listobject.o Objects/longobject.o Objects/dictobject.o Objects/odictobject.o Objects/memoryobject.o Objects/methodobject.o Objects/moduleobject.o Objects/namespaceobject.o Objects/object.o Objects/obmalloc.o Objects/picklebufobject.o Objects/rangeobject.o Objects/setobject.o Objects/sliceobject.o Objects/structseq.o Objects/tupleobject.o Objects/typeobject.o Objects/unicodeobject.o Objects/unicodectype.o Objects/unionobject.o Objects/weakrefobject.o Python/_warnings.o Python/Python-ast.o Python/asdl.o Python/ast.o Python/ast_opt.o Python/ast_unparse.o Python/bltinmodule.o Python/ceval.o Python/codecs.o Python/compile.o Python/context.o Python/dynamic_annotations.o Python/errors.o Python/frozenmain.o Python/future.o Python/getargs.o Python/getcompiler.o Python/getcopyright.o Python/getplatform.o Python/getversion.o Python/hamt.o Python/hashtable.o Python/import.o Python/importdl.o Python/initconfig.o Python/marshal.o Python/modsupport.o Python/mysnprintf.o Python/mystrtoul.o Python/pathconfig.o Python/preconfig.o Python/pyarena.o Python/pyctype.o Python/pyfpe.o Python/pyhash.o Python/pylifecycle.o Python/pymath.o Python/pystate.o Python/pythonrun.o Python/pytime.o Python/bootstrap_hash.o Python/structmember.o Python/symtable.o Python/sysmodule.o Python/thread.o Python/traceback.o Python/getopt.o Python/pystrcmp.o Python/pystrtod.o Python/pystrhex.o Python/dtoa.o Python/formatter_unicode.o Python/fileutils.o Python/suggestions.o Python/dynload_shlib.o    Modules/config.o Modules/getpath.o Modules/main.o Modules/gcmodule.o Modules/posixmodule.o  Modules/errnomodule.o  Modules/pwdmodule.o  Modules/_sre.o  Modules/_codecsmodule.o  Modules/_weakref.o  Modules/_functoolsmodule.o  Modules/_operator.o  Modules/_collectionsmodule.o  Modules/_abc.o  Modules/itertoolsmodule.o  Modules/atexitmodule.o  Modules/signalmodule.o  Modules/_stat.o  Modules/timemodule.o  Modules/_threadmodule.o  Modules/_localemodule.o  Modules/_iomodule.o Modules/iobase.o Modules/fileio.o Modules/bytesio.o Modules/bufferedio.o Modules/textio.o Modules/stringio.o  Modules/faulthandler.o  Modules/_tracemalloc.o  Modules/symtablemodule.o  Modules/xxsubtype.o Python/frozen.o
+10096-[DEBUG]:   	if test libpython3.10.so != libpython3.10.so; then \
+10097-[DEBUG]:   		ln -f libpython3.10.so libpython3.10.so; \
+10098-[DEBUG]:   	else \
+10099-[DEBUG]:   	fi
+10100-[DEBUG]:   	_PYTHON_PROJECT_BASE=/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/android-build _PYTHON_HOST_PLATFORM=linux-aarch64 PYTHONPATH=/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Lib _PYTHON_SYSCONFIGDATA_NAME=_sysconfigdata__linux_aarch64-linux-android python3 -S -m sysconfig --generate-posix-vars ;\
+10101-[DEBUG]:   	if test $? -ne 0 ; then \
+10102:[DEBUG]:   		echo "generate-posix-vars failed" ; \
+10103-[DEBUG]:   		rm -f ./pybuilddir.txt ; \
+10104-[DEBUG]:   		exit 1 ; \
+10105-[DEBUG]:   	fi
+10106-[DEBUG]:   	running build
+10107-[DEBUG]:   	running build_ext
+10108-[DEBUG]:   	INFO: Can't locate Tcl/Tk libs and/or headers
+--
+10217-[DEBUG]:   	creating build/temp.linux-aarch64-3.10/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Modules/_multiprocessing
+10218-[DEBUG]:   	In file included from /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Modules/_multiprocessing/multiprocessing.c:25:
+10219-[DEBUG]:   	/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Modules/_multiprocessing/clinic/multiprocessing.c.h:116:1: warning: unused function '_multiprocessing_sem_unlink' [-Wunused-function]
+10220-[DEBUG]:   	_multiprocessing_sem_unlink(PyObject *module, PyObject *arg)
+10221-[DEBUG]:   	^
+10222-[DEBUG]:   	1 warning generated.
+10223-[DEBUG]:   	building 'xxlimited' extension
+10224-[DEBUG]:   	building 'xxlimited_35' extension
+10225-[DEBUG]:   	building '_ctypes' extension
+10226-[DEBUG]:   	
+10227:[DEBUG]:   	The necessary bits to build these optional modules were not found:
+10228-[DEBUG]:   	_bz2                  _curses               _curses_panel
+10229-[DEBUG]:   	_dbm                  _gdbm                 _lzma
+10230-[DEBUG]:   	_posixshmem           _tkinter              _uuid
+10231-[DEBUG]:   	nis                   readline              spwd
+10232-[DEBUG]:   	To find the necessary bits, look in setup.py in detect_modules() for the module's name.
+10233-[DEBUG]:   	
+10234-[DEBUG]:   	
+10235-[DEBUG]:   	The following modules found by detect_modules() in setup.py, have been
+10236-[DEBUG]:   	built by the Makefile instead, as configured by the Setup files:
+10237-[DEBUG]:   	_abc                  pwd                   time
+10238-[DEBUG]:   	
+10239-[DEBUG]:   	
+10240:[DEBUG]:   	Failed to build these modules:
+10241-[DEBUG]:   	_crypt                grp
+10242-[DEBUG]:   	
+10243-[DEBUG]:   	running build_scripts
+10244-[DEBUG]:   	creating build/scripts-3.10
+10245-[DEBUG]:   	copying and adjusting /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Tools/scripts/pydoc3 -> build/scripts-3.10
+10246-[DEBUG]:   	copying and adjusting /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/python3/arm64-v8a__ndk_target_24/python3/Tools/scripts/idle3 -> build/scripts-3.10
+--
+11189-[DEBUG]:   	copying pkg_resources/_vendor/packaging/utils.py -> build/lib/pkg_resources/_vendor/packaging
+11190-[DEBUG]:   	copying pkg_resources/_vendor/packaging/__about__.py -> build/lib/pkg_resources/_vendor/packaging
+11191-[DEBUG]:   	copying pkg_resources/_vendor/packaging/_typing.py -> build/lib/pkg_resources/_vendor/packaging
+11192-[DEBUG]:   	copying pkg_resources/_vendor/packaging/tags.py -> build/lib/pkg_resources/_vendor/packaging
+11193-[DEBUG]:   	copying pkg_resources/_vendor/packaging/markers.py -> build/lib/pkg_resources/_vendor/packaging
+11194-[DEBUG]:   	copying pkg_resources/_vendor/packaging/_compat.py -> build/lib/pkg_resources/_vendor/packaging
+11195-[DEBUG]:   	copying pkg_resources/_vendor/packaging/__init__.py -> build/lib/pkg_resources/_vendor/packaging
+11196-[DEBUG]:   	copying pkg_resources/_vendor/packaging/version.py -> build/lib/pkg_resources/_vendor/packaging
+11197-[DEBUG]:   	copying pkg_resources/_vendor/packaging/specifiers.py -> build/lib/pkg_resources/_vendor/packaging
+11198-[DEBUG]:   	copying pkg_resources/_vendor/packaging/_structures.py -> build/lib/pkg_resources/_vendor/packaging
+11199:[DEBUG]:   	package init file 'pkg_resources/tests/data/__init__.py' not found (or not a regular file)
+11200:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package-source/__init__.py' not found (or not a regular file)
+11201-[DEBUG]:   	creating build/lib/pkg_resources/tests
+11202-[DEBUG]:   	creating build/lib/pkg_resources/tests/data
+11203-[DEBUG]:   	creating build/lib/pkg_resources/tests/data/my-test-package-source
+11204-[DEBUG]:   	copying pkg_resources/tests/data/my-test-package-source/setup.py -> build/lib/pkg_resources/tests/data/my-test-package-source
+11205:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package-zip/__init__.py' not found (or not a regular file)
+11206:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package_unpacked-egg/__init__.py' not found (or not a regular file)
+11207:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package_zipped-egg/__init__.py' not found (or not a regular file)
+11208-[DEBUG]:   	creating build/lib/setuptools/extern
+11209-[DEBUG]:   	copying setuptools/extern/__init__.py -> build/lib/setuptools/extern
+11210-[DEBUG]:   	creating build/lib/setuptools/_vendor
+11211-[DEBUG]:   	copying setuptools/_vendor/pyparsing.py -> build/lib/setuptools/_vendor
+11212-[DEBUG]:   	copying setuptools/_vendor/ordered_set.py -> build/lib/setuptools/_vendor
+11213-[DEBUG]:   	copying setuptools/_vendor/__init__.py -> build/lib/setuptools/_vendor
+--
+11273-[DEBUG]:   	copying setuptools/_vendor/packaging/utils.py -> build/lib/setuptools/_vendor/packaging
+11274-[DEBUG]:   	copying setuptools/_vendor/packaging/__about__.py -> build/lib/setuptools/_vendor/packaging
+11275-[DEBUG]:   	copying setuptools/_vendor/packaging/_typing.py -> build/lib/setuptools/_vendor/packaging
+11276-[DEBUG]:   	copying setuptools/_vendor/packaging/tags.py -> build/lib/setuptools/_vendor/packaging
+11277-[DEBUG]:   	copying setuptools/_vendor/packaging/markers.py -> build/lib/setuptools/_vendor/packaging
+11278-[DEBUG]:   	copying setuptools/_vendor/packaging/_compat.py -> build/lib/setuptools/_vendor/packaging
+11279-[DEBUG]:   	copying setuptools/_vendor/packaging/__init__.py -> build/lib/setuptools/_vendor/packaging
+11280-[DEBUG]:   	copying setuptools/_vendor/packaging/version.py -> build/lib/setuptools/_vendor/packaging
+11281-[DEBUG]:   	copying setuptools/_vendor/packaging/specifiers.py -> build/lib/setuptools/_vendor/packaging
+11282-[DEBUG]:   	copying setuptools/_vendor/packaging/_structures.py -> build/lib/setuptools/_vendor/packaging
+11283:[DEBUG]:   	package init file 'setuptools/tests/indexes/__init__.py' not found (or not a regular file)
+11284:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/__init__.py' not found (or not a regular file)
+11285:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/simple/__init__.py' not found (or not a regular file)
+11286:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/simple/foobar/__init__.py' not found (or not a regular file)
+11287-[DEBUG]:   	creating build/lib/setuptools/_distutils/command
+11288-[DEBUG]:   	copying setuptools/_distutils/command/clean.py -> build/lib/setuptools/_distutils/command
+11289-[DEBUG]:   	copying setuptools/_distutils/command/bdist_wininst.py -> build/lib/setuptools/_distutils/command
+11290-[DEBUG]:   	copying setuptools/_distutils/command/install_egg_info.py -> build/lib/setuptools/_distutils/command
+11291-[DEBUG]:   	copying setuptools/_distutils/command/check.py -> build/lib/setuptools/_distutils/command
+11292-[DEBUG]:   	copying setuptools/_distutils/command/build_py.py -> build/lib/setuptools/_distutils/command
+--
+11645-[DEBUG]:   	running install_scripts
+11646-[DEBUG]:   	Installing easy_install script to /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/python-installs/knifehit/arm64-v8a/usr/local/bin
+11647-[DEBUG]:   	Installing easy_install-3.10 script to /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/python-installs/knifehit/arm64-v8a/usr/local/bin
+11648-[DEBUG]:   	creating /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/python-installs/knifehit/arm64-v8a/./distutils-precedence.pth
+11649-stty: 'standard input': Inappropriate ioctl for device
+11650-[DEBUG]:   -> running python3 setup.py install -O2 --root=/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build --install-lib=Lib/site-packages
+11651-[DEBUG]:   	running install
+11652-[DEBUG]:   	Distribution option extra_path is deprecated. See issue27919 for details.
+11653-[DEBUG]:   	running build
+11654-[DEBUG]:   	running build_py
+11655:[DEBUG]:   	package init file 'pkg_resources/tests/data/__init__.py' not found (or not a regular file)
+11656:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package-source/__init__.py' not found (or not a regular file)
+11657:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package-zip/__init__.py' not found (or not a regular file)
+11658:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package_unpacked-egg/__init__.py' not found (or not a regular file)
+11659:[DEBUG]:   	package init file 'pkg_resources/tests/data/my-test-package_zipped-egg/__init__.py' not found (or not a regular file)
+11660:[DEBUG]:   	package init file 'setuptools/tests/indexes/__init__.py' not found (or not a regular file)
+11661:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/__init__.py' not found (or not a regular file)
+11662:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/simple/__init__.py' not found (or not a regular file)
+11663:[DEBUG]:   	package init file 'setuptools/tests/indexes/test_links_priority/simple/foobar/__init__.py' not found (or not a regular file)
+11664-[DEBUG]:   	running install_lib
+11665-[DEBUG]:   	creating /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/Lib
+11666-[DEBUG]:   	creating /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/Lib/site-packages
+11667-[DEBUG]:   	creating /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/Lib/site-packages/_distutils_hack
+11668-[DEBUG]:   	copying build/lib/_distutils_hack/__init__.py -> /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/Lib/site-packages/_distutils_hack
+11669-[DEBUG]:   	copying build/lib/_distutils_hack/override.py -> /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/hostpython3/desktop/hostpython3/native-build/Lib/site-packages/_distutils_hack
+--
+12298-stty: 'standard input': Inappropriate ioctl for device
+12299-[DEBUG]:   -> running python3 setup.py build_ext -v
+12300-[DEBUG]:   	warning: [options] bootstrap class path not set in conjunction with -source 8
+12301-[DEBUG]:   	1 warning
+12302-[DEBUG]:   	running build_ext
+12303-[DEBUG]:   	building 'jnius' extension
+12304-[DEBUG]:   	creating build
+12305-[DEBUG]:   	creating build/temp.linux-x86_64-3.10
+12306-[DEBUG]:   	creating build/temp.linux-x86_64-3.10/jnius
+12307-Exception in thread background thread for pid 41683:
+12308:Traceback (most recent call last):
+12309-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+12310-    self.run()
+12311-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 982, in run
+12312-    self._target(*self._args, **self._kwargs)
+12313-  File "/home/runner/.local/lib/python3.11/site-packages/sh.py", line 1641, in wrap
+12314-    fn(*rgs, **kwargs)
+--
+12328-1 warning
+12329-running build_ext
+12330-building 'jnius' extension
+12331-creating build
+12332-creating build/temp.linux-x86_64-3.10
+12333-creating build/temp.linux-x86_64-3.10/jnius
+12334-
+12335-
+12336-  STDERR:
+12337-
+12338:[INFO]:    pyjnius first build failed (as expected)
+12339-[INFO]:    Running cython where appropriate
+12340-[INFO]:    Cythonize jnius/jnius.pyx
+12341-stty: 'standard input': Inappropriate ioctl for device
+12342-[DEBUG]:   -> running python3 -cimport sys; from Cython.Compiler.Main import setuptools_main; sys.exit(setuptools_main()); ./jnius/jnius.pyx
+12343-[DEBUG]:   	/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/Cython/Compiler/Main.py:369: FutureWarning: Cython directive 'language_level' not set, using 2 for now (Py2). This will change in a later release! File: /home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/pyjnius-sdl2/arm64-v8a__ndk_target_24/pyjnius/jnius/jnius.pyx
+12344-[DEBUG]:   	  tree = Parsing.p_module(s, pxd, full_module_name)
+--
+12434-stty: 'standard input': Inappropriate ioctl for device
+12435-[DEBUG]:   -> running python3 setup.py build_ext -v
+12436-[DEBUG]:   	/home/runner/work/KnifeHit/KnifeHit/.buildozer/android/platform/build-arm64-v8a/build/other_builds/android-sdl2/arm64-v8a__ndk_target_24/android/setup.py:1: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+12437-[DEBUG]:   	  from distutils.core import setup, Extension
+12438-[DEBUG]:   	running build_ext
+12439-[DEBUG]:   	building 'android._android' extension
+12440-[DEBUG]:   	creating build
+12441-[DEBUG]:   	creating build/temp.linux-x86_64-3.10
+12442-[DEBUG]:   	creating build/temp.linux-x86_64-3.10/android
+12443-Exception in thread background thread for pid 41814:
+12444:Traceback (most recent call last):
+12445-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+12446-    self.run()
+12447-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/threading.py", line 982, in run
+12448-    self._target(*self._args, **self._kwargs)
+12449-  File "/home/runner/.local/lib/python3.11/site-packages/sh.py", line 1641, in wrap
+12450-    fn(*rgs, **kwargs)
+--
+12464-  from distutils.core import setup, Extension
+12465-running build_ext
+12466-building 'android._android' extension
+12467-creating build
+12468-creating build/temp.linux-x86_64-3.10
+12469-creating build/temp.linux-x86_64-3.10/android
